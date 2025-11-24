@@ -12,97 +12,96 @@ os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 PROFILE = {
     "name": "Sankalp Mishra",
-    "tagline": "Economics & Finance Data Strategist",
+    "tagline": "Creative Data Explorer",
     "location": "Mumbai, India",
-    "availability": "Open to macro research, investment strategy, and FinTech analytics roles",
+    "availability": "Curating playful analytics sandboxes and rapid insight demos",
     "headline": (
-        "I translate messy macroeconomic signals into crisp narratives, actionable forecasts,"
-        " and investable ideas."
+        "I craft welcoming playgrounds for messy CSVs, giving every dataset a stage to surprise us."
     ),
 }
 
 IMPACT_METRICS = [
-    {"label": "Capital Impact", "value": "$3.2B", "context": "Assets influenced by analytics"},
-    {"label": "Research Velocity", "value": "140 hrs", "context": "Saved per quarter via automation"},
-    {"label": "Signal Accuracy", "value": "93%", "context": "Directional hit-rate vs. benchmarks"},
-    {"label": "Policy Coverage", "value": "17", "context": "Economies monitored in real time"},
+    {"label": "Datasets Explored", "value": "410+", "context": "hands-on profiling sessions"},
+    {"label": "Visualization Presets", "value": "28", "context": "ready-to-run stories"},
+    {"label": "Load To Insight", "value": "< 3 min", "context": "upload to sketch"},
+    {"label": "Idea Sparks", "value": "∞", "context": "prompts generated"},
 ]
 
 VALUE_PILLARS = [
     {
-        "title": "Macro Strategy",
-        "copy": "Scenario design + stress testing for central banks, sovereign wealth funds, and global AMs.",
+        "title": "Rapid Profiling",
+        "copy": "Smart defaults surface ranges, gaps, and grain so you can steer faster.",
     },
     {
-        "title": "Financial Modeling",
-        "copy": "Bottom-up models linked to macro drivers, panel regressions, and portfolio sensitivities.",
+        "title": "Visual Synths",
+        "copy": "Layered charts turn raw columns into evolving storyboards.",
     },
     {
-        "title": "Risk Intelligence",
-        "copy": "Intraday alerting pipelines, liquidity heatmaps, and ESG-adjusted risk dashboards.",
+        "title": "Narrative Hooks",
+        "copy": "Micro-copy, titles, and annotations invite collaborators into the data.",
     },
 ]
 
 CASE_STUDIES = [
     {
-        "title": "Sovereign Liquidity Early-Warning System",
-        "result": "Cut false alarms by 57% and anticipated two downgrades three weeks early.",
-        "details": "Combined BIS flows, FX options, and funding spreads into a live probability score.",
+        "title": "Sensor Roll-Up Canvas",
+        "result": "Unified 12M+ readings into curiosity cards for field teams.",
+        "details": "Auto-clustered anomalies and piped highlights into a real-time wall.",
     },
     {
-        "title": "Carbon-to-Credit Transmission Map",
-        "result": "Unlocked $220M sustainability-linked issuance by quantifying carbon intensity deltas.",
-        "details": "Mapped Scope 1 & 2 reductions to pricing spreads with a blended machine learning stack.",
+        "title": "Support Inbox Storyboard",
+        "result": "Let ops skim conversation themes in under a minute.",
+        "details": "Mixed embeddings with visual prompts to humanize the metrics.",
     },
     {
-        "title": "Inflation Nowcast Suite",
-        "result": "Brought forecast error under 40 bps while compressing delivery cycles to daily.",
-        "details": "Used point-of-sale data, freight indices, and text sentiment to refresh inflation outlooks.",
+        "title": "Community Data Playground",
+        "result": "Grew participation 3x by letting everyone remix city datasets.",
+        "details": "Embedded drag-and-drop explorers inside a civic hack night site.",
     },
 ]
 
 TOOLKIT = {
-    "core": ["Python", "SQL", "R", "dbt", "Spark"],
-    "analytics": ["Time-series modeling", "Bayesian inference", "Explainable AI"],
-    "platforms": ["Bloomberg", "FactSet", "Refinitiv", "Snowflake", "Power BI"],
+    "core": ["Python", "SQL", "TypeScript", "Figma", "Bash"],
+    "analytics": ["Time-series", "Segmentation", "Explainable ML"],
+    "platforms": ["DuckDB", "Snowflake", "BigQuery", "Power BI", "Superset"],
 }
 
-MACRO_DASHBOARD = {
-    "Global Growth Momentum": [
-        {"period": "2022 Q1", "value": 2.5},
-        {"period": "2022 Q2", "value": 2.1},
-        {"period": "2022 Q3", "value": 2.3},
-        {"period": "2022 Q4", "value": 2.9},
-        {"period": "2023 Q1", "value": 2.7},
-        {"period": "2023 Q2", "value": 2.4},
-        {"period": "2023 Q3", "value": 2.6},
-        {"period": "2023 Q4", "value": 2.8},
-        {"period": "2024 Q1", "value": 3.1},
-        {"period": "2024 Q2", "value": 3.4},
+SIGNAL_BOARD = {
+    "Signal Drift": [
+        {"period": "2022 Q1", "value": 42},
+        {"period": "2022 Q2", "value": 38},
+        {"period": "2022 Q3", "value": 44},
+        {"period": "2022 Q4", "value": 51},
+        {"period": "2023 Q1", "value": 57},
+        {"period": "2023 Q2", "value": 49},
+        {"period": "2023 Q3", "value": 53},
+        {"period": "2023 Q4", "value": 61},
+        {"period": "2024 Q1", "value": 66},
+        {"period": "2024 Q2", "value": 69},
     ],
-    "Inflation Pulse": [
-        {"period": "2022 Q1", "value": 7.2},
-        {"period": "2022 Q2", "value": 8.1},
-        {"period": "2022 Q3", "value": 8.4},
-        {"period": "2022 Q4", "value": 7.8},
-        {"period": "2023 Q1", "value": 6.9},
-        {"period": "2023 Q2", "value": 6.2},
-        {"period": "2023 Q3", "value": 5.7},
-        {"period": "2023 Q4", "value": 5.2},
-        {"period": "2024 Q1", "value": 4.8},
-        {"period": "2024 Q2", "value": 4.5},
+    "Freshness Score": [
+        {"period": "2022 Q1", "value": 68},
+        {"period": "2022 Q2", "value": 71},
+        {"period": "2022 Q3", "value": 64},
+        {"period": "2022 Q4", "value": 73},
+        {"period": "2023 Q1", "value": 79},
+        {"period": "2023 Q2", "value": 74},
+        {"period": "2023 Q3", "value": 81},
+        {"period": "2023 Q4", "value": 84},
+        {"period": "2024 Q1", "value": 87},
+        {"period": "2024 Q2", "value": 90},
     ],
-    "Yield Curve Pressure": [
-        {"period": "2022 Q1", "value": -35},
-        {"period": "2022 Q2", "value": -15},
-        {"period": "2022 Q3", "value": -5},
-        {"period": "2022 Q4", "value": 10},
-        {"period": "2023 Q1", "value": 45},
-        {"period": "2023 Q2", "value": 32},
-        {"period": "2023 Q3", "value": 18},
-        {"period": "2023 Q4", "value": -4},
-        {"period": "2024 Q1", "value": 8},
-        {"period": "2024 Q2", "value": 27},
+    "Anomaly Temperature": [
+        {"period": "2022 Q1", "value": 22},
+        {"period": "2022 Q2", "value": 31},
+        {"period": "2022 Q3", "value": 28},
+        {"period": "2022 Q4", "value": 36},
+        {"period": "2023 Q1", "value": 41},
+        {"period": "2023 Q2", "value": 33},
+        {"period": "2023 Q3", "value": 29},
+        {"period": "2023 Q4", "value": 37},
+        {"period": "2024 Q1", "value": 45},
+        {"period": "2024 Q2", "value": 48},
     ],
 }
 
@@ -139,14 +138,14 @@ def home():
         pillars=VALUE_PILLARS,
         cases=CASE_STUDIES,
         toolkit=TOOLKIT,
-        macro_keys=list(MACRO_DASHBOARD.keys()),
+        signal_keys=list(SIGNAL_BOARD.keys()),
         upload_error=upload_error,
     )
 
 
-@app.route('/api/macro-dashboard')
-def macro_dashboard():
-    return jsonify(MACRO_DASHBOARD)
+@app.route('/api/signal-wall')
+def signal_wall():
+    return jsonify(SIGNAL_BOARD)
 
 @app.route('/explorer/<filename>', methods=['GET', 'POST'])
 def explorer_page(filename):

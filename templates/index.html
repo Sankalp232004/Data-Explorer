@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ profile.name }} · Data-Forward Economics Portfolio</title>
+    <title>{{ profile.name }} · Data Explorer Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,12 +14,12 @@
 <body>
     <header class="hero" id="top">
         <nav class="site-nav">
-            <div class="logo">Macro Data Lab</div>
+            <div class="logo">Data Explorer Studio</div>
             <div class="nav-links">
                 <a href="#story">Method</a>
-                <a href="#dashboard">Signals</a>
-                <a href="#work">Case Files</a>
-                <a href="#data-lab">Data Lab</a>
+                <a href="#dashboard">Signal Wall</a>
+                <a href="#work">Playbooks</a>
+                <a href="#data-lab">Lab</a>
                 <a href="#contact">Contact</a>
             </div>
         </nav>
@@ -30,8 +30,8 @@
                 <p class="tagline">{{ profile.tagline }}</p>
                 <p class="headline">{{ profile.headline }}</p>
                 <div class="hero-cta">
-                    <a class="btn primary" href="#dashboard">View Macro Dashboard</a>
-                    <a class="btn secondary" href="#data-lab">Launch Data Lab</a>
+                    <a class="btn primary" href="#dashboard">Explore Signal Wall</a>
+                    <a class="btn secondary" href="#data-lab">Open Data Lab</a>
                 </div>
             </div>
             <div class="hero-panel">
@@ -53,7 +53,7 @@
         <section id="story" class="pillars">
             <div class="section-heading">
                 <p class="eyebrow">Value Design</p>
-                <h2>Three pillars for modern macro & finance work</h2>
+                <h2>Three pillars for playful data work</h2>
             </div>
             <div class="pillar-grid">
                 {% for pillar in pillars %}
@@ -67,23 +67,23 @@
 
         <section id="dashboard" class="dashboard">
             <div class="section-heading">
-                <p class="eyebrow">Signal Board</p>
-                <h2>Macro dashboard updated with live-style data</h2>
-                <p>Pick an indicator to watch the regime shifts across quarters. This mirrors the exploratory tools I build for investment committees.</p>
+                <p class="eyebrow">Signal Wall</p>
+                <h2>Live-style indicators for any dataset story</h2>
+                <p>Pick an indicator to feel how I compose motion, texture, and thresholds before plugging in a fresh CSV.</p>
             </div>
-            <div class="indicator-controls" data-endpoint="{{ url_for('macro_dashboard') }}">
-                {% for indicator in macro_keys %}
+            <div class="indicator-controls" data-endpoint="{{ url_for('signal_wall') }}">
+                {% for indicator in signal_keys %}
                 <button type="button" data-indicator="{{ indicator }}" class="indicator-btn{% if loop.first %} active{% endif %}">{{ indicator }}</button>
                 {% endfor %}
             </div>
             <div class="chart-wrapper">
-                <div id="macro-chart" aria-live="polite"></div>
+                <div id="signal-chart" aria-live="polite"></div>
                 <aside class="chart-notes">
                     <h4>Interpretation Lens</h4>
                     <ul>
-                        <li>Color bands track alert regimes to focus attention fast.</li>
-                        <li>Hover for exact data points, double-click to isolate a trend.</li>
-                        <li>Use this blueprint to plug in employer datasets in minutes.</li>
+                        <li>Color ribbons suggest calm versus spike territory.</li>
+                        <li>Hover for precise values, double-click to isolate a run.</li>
+                        <li>Swap in any indicator data—structure stays, story shifts.</li>
                     </ul>
                 </aside>
             </div>
@@ -91,8 +91,8 @@
 
         <section id="work" class="case-studies">
             <div class="section-heading">
-                <p class="eyebrow">Case Files</p>
-                <h2>Selected build-outs that blend research, data, and storytelling</h2>
+                <p class="eyebrow">Playbooks</p>
+                <h2>Selected build-outs that celebrate curious data stories</h2>
             </div>
             <div class="case-grid">
                 {% for case in cases %}
@@ -108,7 +108,7 @@
         <section class="toolkit">
             <div class="section-heading">
                 <p class="eyebrow">Execution Stack</p>
-                <h2>Research, modeling, and storytelling toolkit</h2>
+                <h2>Tools I reach for when shaping explorers</h2>
             </div>
             <div class="tool-columns">
                 <article>
@@ -120,7 +120,7 @@
                     <p>{{ toolkit.analytics | join(', ') }}</p>
                 </article>
                 <article>
-                    <h3>Market Platforms</h3>
+                    <h3>Favorite Platforms</h3>
                     <p>{{ toolkit.platforms | join(', ') }}</p>
                 </article>
             </div>
@@ -129,8 +129,8 @@
         <section id="data-lab" class="data-lab">
             <div class="section-heading">
                 <p class="eyebrow">Bring Your Data</p>
-                <h2>Upload a CSV to interrogate it instantly</h2>
-                <p>The explorer mirrors the workflow I use when I land a new investment question—profiling, visualizing, and annotating within minutes.</p>
+                <h2>Upload a CSV to see it come alive</h2>
+                <p>This explorer mirrors how I poke, prod, and sketch quick narratives the moment a file lands in my inbox.</p>
             </div>
             {% if upload_error %}
             <div class="alert">{{ upload_error }}</div>
@@ -140,14 +140,14 @@
                 <input id="file" type="file" name="file" accept=".csv" required>
                 <button type="submit" class="btn primary">Open in Explorer</button>
             </form>
-            <p class="upload-note">No file leaves the browser session; everything runs locally for discretion.</p>
+            <p class="upload-note">Everything runs locally inside this session so your data stays on your machine.</p>
         </section>
     </main>
 
     <footer id="contact">
         <div>
-            <h3>Let’s talk macro, risk, and data operations</h3>
-            <p>Reach out for research roles, rotations on strategy desks, or collaborative case studies.</p>
+            <h3>Let’s talk about data experiments</h3>
+            <p>Ping me when you need an explorer for a sprint, a showcase, or a whimsical community demo.</p>
         </div>
         <div class="footer-actions">
             <a class="btn secondary" href="mailto:sankalp2316@gmail.com">Email</a>

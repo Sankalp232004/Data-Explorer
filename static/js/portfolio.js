@@ -1,10 +1,10 @@
-const chartElement = document.getElementById('macro-chart');
+const chartElement = document.getElementById('signal-chart');
 const controlWrapper = document.querySelector('.indicator-controls[data-endpoint]');
 
-async function fetchMacroSeries(endpoint) {
+async function fetchSignalSeries(endpoint) {
     const response = await fetch(endpoint);
     if (!response.ok) {
-        throw new Error('Unable to load macro dashboard data.');
+        throw new Error('Unable to load signal wall data.');
     }
     return response.json();
 }
@@ -23,15 +23,15 @@ function renderChart(indicator, series) {
         x: periods,
         y: values,
         line: {
-            color: '#6cf0c2',
+            color: '#ffb347',
             width: 3,
             shape: 'spline'
         },
         marker: {
-            color: '#79a7ff',
+            color: '#c084fc',
             size: 9,
             line: {
-                color: '#05070f',
+                color: '#030617',
                 width: 2
             }
         },
@@ -52,7 +52,7 @@ function renderChart(indicator, series) {
             gridcolor: 'rgba(255,255,255,0.05)',
         },
         yaxis: {
-            title: 'Index',
+            title: indicator,
             zerolinecolor: '#1f2937',
             gridcolor: 'rgba(255,255,255,0.05)'
         },
@@ -72,7 +72,7 @@ function renderChart(indicator, series) {
     Plotly.react(chartElement, data, layout, {displayModeBar: false, responsive: true});
 }
 
-function wireIndicatorButtons(macroData) {
+function wireIndicatorButtons(signalData) {
     if (!controlWrapper) {
         return;
     }
@@ -81,7 +81,7 @@ function wireIndicatorButtons(macroData) {
     buttons.forEach(button => {
         button.addEventListener('click', () => {
             const indicator = button.dataset.indicator;
-            const series = macroData[indicator];
+            const series = signalData[indicator];
             if (!series) {
                 return;
             }
@@ -102,8 +102,8 @@ function wireIndicatorButtons(macroData) {
     }
 
     try {
-        const macroData = await fetchMacroSeries(controlWrapper.dataset.endpoint);
-        wireIndicatorButtons(macroData);
+        const signalData = await fetchSignalSeries(controlWrapper.dataset.endpoint);
+        wireIndicatorButtons(signalData);
     } catch (error) {
         chartElement.innerHTML = `<p class="alert">${error.message}</p>`;
         console.error(error);
