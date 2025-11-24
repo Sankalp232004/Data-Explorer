@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ profile.name }} · Data-Forward Economics Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+    <script type="module" src="{{ url_for('static', filename='js/portfolio.js') }}" defer></script>
+</head>
+<body>
+    <header class="hero" id="top">
+        <nav class="site-nav">
+            <div class="logo">Macro Data Lab</div>
+            <div class="nav-links">
+                <a href="#story">Method</a>
+                <a href="#dashboard">Signals</a>
+                <a href="#work">Case Files</a>
+                <a href="#data-lab">Data Lab</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <div class="hero-copy">
+                <p class="eyebrow">{{ profile.location }} · {{ profile.availability }}</p>
+                <h1>{{ profile.name }}</h1>
+                <p class="tagline">{{ profile.tagline }}</p>
+                <p class="headline">{{ profile.headline }}</p>
+                <div class="hero-cta">
+                    <a class="btn primary" href="#dashboard">View Macro Dashboard</a>
+                    <a class="btn secondary" href="#data-lab">Launch Data Lab</a>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <h3>Impact Snapshot</h3>
+                <div class="metric-grid">
+                    {% for metric in metrics %}
+                    <article class="metric-card">
+                        <span class="metric-value">{{ metric.value }}</span>
+                        <span class="metric-label">{{ metric.label }}</span>
+                        <p>{{ metric.context }}</p>
+                    </article>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="story" class="pillars">
+            <div class="section-heading">
+                <p class="eyebrow">Value Design</p>
+                <h2>Three pillars for modern macro & finance work</h2>
+            </div>
+            <div class="pillar-grid">
+                {% for pillar in pillars %}
+                <article>
+                    <h3>{{ pillar.title }}</h3>
+                    <p>{{ pillar.copy }}</p>
+                </article>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard">
+            <div class="section-heading">
+                <p class="eyebrow">Signal Board</p>
+                <h2>Macro dashboard updated with live-style data</h2>
+                <p>Pick an indicator to watch the regime shifts across quarters. This mirrors the exploratory tools I build for investment committees.</p>
+            </div>
+            <div class="indicator-controls" data-endpoint="{{ url_for('macro_dashboard') }}">
+                {% for indicator in macro_keys %}
+                <button type="button" data-indicator="{{ indicator }}" class="indicator-btn{% if loop.first %} active{% endif %}">{{ indicator }}</button>
+                {% endfor %}
+            </div>
+            <div class="chart-wrapper">
+                <div id="macro-chart" aria-live="polite"></div>
+                <aside class="chart-notes">
+                    <h4>Interpretation Lens</h4>
+                    <ul>
+                        <li>Color bands track alert regimes to focus attention fast.</li>
+                        <li>Hover for exact data points, double-click to isolate a trend.</li>
+                        <li>Use this blueprint to plug in employer datasets in minutes.</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <section id="work" class="case-studies">
+            <div class="section-heading">
+                <p class="eyebrow">Case Files</p>
+                <h2>Selected build-outs that blend research, data, and storytelling</h2>
+            </div>
+            <div class="case-grid">
+                {% for case in cases %}
+                <article>
+                    <h3>{{ case.title }}</h3>
+                    <p class="case-result">{{ case.result }}</p>
+                    <p>{{ case.details }}</p>
+                </article>
+                {% endfor %}
+            </div>
+        </section>
+
+        <section class="toolkit">
+            <div class="section-heading">
+                <p class="eyebrow">Execution Stack</p>
+                <h2>Research, modeling, and storytelling toolkit</h2>
+            </div>
+            <div class="tool-columns">
+                <article>
+                    <h3>Core Languages</h3>
+                    <p>{{ toolkit.core | join(', ') }}</p>
+                </article>
+                <article>
+                    <h3>Analytics Patterns</h3>
+                    <p>{{ toolkit.analytics | join(', ') }}</p>
+                </article>
+                <article>
+                    <h3>Market Platforms</h3>
+                    <p>{{ toolkit.platforms | join(', ') }}</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="data-lab" class="data-lab">
+            <div class="section-heading">
+                <p class="eyebrow">Bring Your Data</p>
+                <h2>Upload a CSV to interrogate it instantly</h2>
+                <p>The explorer mirrors the workflow I use when I land a new investment question—profiling, visualizing, and annotating within minutes.</p>
+            </div>
+            {% if upload_error %}
+            <div class="alert">{{ upload_error }}</div>
+            {% endif %}
+            <form class="upload-form" method="post" enctype="multipart/form-data">
+                <label for="file">Upload CSV</label>
+                <input id="file" type="file" name="file" accept=".csv" required>
+                <button type="submit" class="btn primary">Open in Explorer</button>
+            </form>
+            <p class="upload-note">No file leaves the browser session; everything runs locally for discretion.</p>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div>
+            <h3>Let’s talk macro, risk, and data operations</h3>
+            <p>Reach out for research roles, rotations on strategy desks, or collaborative case studies.</p>
+        </div>
+        <div class="footer-actions">
+            <a class="btn secondary" href="mailto:sankalp2316@gmail.com">Email</a>
+            <a class="btn secondary" href="https://www.linkedin.com/in/sankalp-mishra" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+    </footer>
+</body>
+</html>
