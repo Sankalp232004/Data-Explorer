@@ -3,155 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ profile.name }} · Data Explorer Studio</title>
+    <title>Data Explorer — Self-Service Data Quality &amp; EDA Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
-    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
-    <script type="module" src="{{ url_for('static', filename='js/portfolio.js') }}" defer></script>
+    <script defer src="{{ url_for('static', filename='js/landing.js') }}"></script>
 </head>
 <body>
-    <header class="hero" id="top">
-        <nav class="site-nav">
-            <div class="logo">Data Explorer Studio</div>
-            <div class="nav-links">
-                <a href="#story">Method</a>
-                <a href="#dashboard">Signal Wall</a>
-                <a href="#work">Playbooks</a>
-                <a href="#data-lab">Lab</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-        <div class="hero-content">
-            <div class="hero-copy">
-                <p class="eyebrow">{{ profile.location }} · {{ profile.availability }}</p>
-                <h1>{{ profile.name }}</h1>
-                <p class="tagline">{{ profile.tagline }}</p>
-                <p class="headline">{{ profile.headline }}</p>
-                <div class="hero-cta">
-                    <a class="btn primary" href="#dashboard">Explore Signal Wall</a>
-                    <a class="btn secondary" href="#data-lab">Open Data Lab</a>
-                </div>
-            </div>
-            <div class="hero-panel">
-                <h3>Impact Snapshot</h3>
-                <div class="metric-grid">
-                    {% for metric in metrics %}
-                    <article class="metric-card">
-                        <span class="metric-value">{{ metric.value }}</span>
-                        <span class="metric-label">{{ metric.label }}</span>
-                        <p>{{ metric.context }}</p>
-                    </article>
-                    {% endfor %}
-                </div>
-            </div>
+    <header class="site-header">
+        <div class="container nav-row">
+            <a class="brand" href="{{ url_for('home') }}">Data Explorer</a>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#upload">Upload CSV</a>
+                <a href="#samples">Sample Datasets</a>
+                <a href="#capabilities">Capabilities</a>
+                <a href="https://github.com/Sankalp232004/Data-Explorer" target="_blank" rel="noopener">Source</a>
+            </nav>
         </div>
     </header>
 
     <main>
-        <section id="story" class="pillars">
-            <div class="section-heading">
-                <p class="eyebrow">Value Design</p>
-                <h2>Three pillars for playful data work</h2>
-            </div>
-            <div class="pillar-grid">
-                {% for pillar in pillars %}
-                <article>
-                    <h3>{{ pillar.title }}</h3>
-                    <p>{{ pillar.copy }}</p>
-                </article>
-                {% endfor %}
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Automated Data Profiling &amp; Analytics</p>
+                    <h1>Audit, score, and visualize any CSV in seconds.</h1>
+                    <p class="lead">
+                        Upload a flat file or launch a curated business dataset to generate a weighted
+                        data-quality scorecard, column-level statistics, correlation diagnostics,
+                        interactive Plotly charts, and an exportable Markdown audit report.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="#upload">Upload a CSV</a>
+                        <a class="btn secondary" href="#samples">Try Sample Data</a>
+                    </div>
+                </div>
+
+                <div class="upload-card" id="upload">
+                    <h2>Launch Analysis</h2>
+                    <p class="muted">Accepted format: UTF-8 or Latin-1 <code>.csv</code> up to {{ max_upload_mb }} MB.</p>
+                    {% if upload_error %}
+                    <div class="alert" role="alert">{{ upload_error }}</div>
+                    {% endif %}
+                    <form method="post" enctype="multipart/form-data" class="upload-form" id="upload-form">
+                        <label class="dropzone" for="csv-file" id="dropzone">
+                            <input id="csv-file" type="file" name="file" accept=".csv" required>
+                            <span class="dropzone-title">Drop a CSV here or click to browse</span>
+                            <span class="dropzone-sub" id="file-label">No file selected</span>
+                        </label>
+                        <button type="submit" class="btn primary full-width">Run Data Profile</button>
+                    </form>
+                    <p class="footnote">Files are stored locally under opaque UUID identifiers and never sent to external APIs.</p>
+                </div>
             </div>
         </section>
 
-        <section id="dashboard" class="dashboard">
-            <div class="section-heading">
-                <p class="eyebrow">Signal Wall</p>
-                <h2>Live-style indicators for any dataset story</h2>
-                <p>Pick an indicator to feel how I compose motion, texture, and thresholds before plugging in a fresh CSV.</p>
-            </div>
-            <div class="indicator-controls" data-endpoint="{{ url_for('signal_wall') }}">
-                {% for indicator in signal_keys %}
-                <button type="button" data-indicator="{{ indicator }}" class="indicator-btn{% if loop.first %} active{% endif %}">{{ indicator }}</button>
-                {% endfor %}
-            </div>
-            <div class="chart-wrapper">
-                <div id="signal-chart" aria-live="polite"></div>
-                <aside class="chart-notes">
-                    <h4>Interpretation Lens</h4>
-                    <ul>
-                        <li>Color ribbons suggest calm versus spike territory.</li>
-                        <li>Hover for precise values, double-click to isolate a run.</li>
-                        <li>Swap in any indicator data—structure stays, story shifts.</li>
-                    </ul>
-                </aside>
-            </div>
-        </section>
-
-        <section id="work" class="case-studies">
-            <div class="section-heading">
-                <p class="eyebrow">Playbooks</p>
-                <h2>Selected build-outs that celebrate curious data stories</h2>
-            </div>
-            <div class="case-grid">
-                {% for case in cases %}
-                <article>
-                    <h3>{{ case.title }}</h3>
-                    <p class="case-result">{{ case.result }}</p>
-                    <p>{{ case.details }}</p>
-                </article>
-                {% endfor %}
+        <section id="samples" class="section-band">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Ready-to-Explore Workbooks</p>
+                    <h2>Inspect realistic enterprise datasets</h2>
+                    <p class="muted">Synthetic operational extracts modeled with realistic missingness, skew, and outliers.</p>
+                </div>
+                <div class="card-grid two-col">
+                    {% for sample in samples %}
+                    <article class="card sample-card">
+                        <span class="badge">{{ sample.domain }}</span>
+                        <h3>{{ sample.title }}</h3>
+                        <p class="muted">{{ sample.description }}</p>
+                        <div class="card-actions">
+                            <a class="btn secondary" href="{{ url_for('explore_sample', slug=sample.slug) }}">Open Studio →</a>
+                            <a class="text-link" href="{{ url_for('api_profile', source_kind='sample', identifier=sample.slug) }}">JSON Profile</a>
+                        </div>
+                    </article>
+                    {% endfor %}
+                </div>
             </div>
         </section>
 
-        <section class="toolkit">
-            <div class="section-heading">
-                <p class="eyebrow">Execution Stack</p>
-                <h2>Tools I reach for when shaping explorers</h2>
+        <section id="capabilities" class="section-plain">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Architecture</p>
+                    <h2>Built for repeatable exploratory analysis</h2>
+                </div>
+                <div class="card-grid three-col">
+                    <article class="card">
+                        <h3>Quality Scorecard</h3>
+                        <p class="muted">Weighted 0–100 rating across completeness (45%), uniqueness (25%), consistency (15%), and IQR outlier health (15%).</p>
+                    </article>
+                    <article class="card">
+                        <h3>Interactive Chart Studio</h3>
+                        <p class="muted">Histograms, box plots, linear-fit scatter charts, aggregated top-N bars, rolling-average time series, and correlation heatmaps.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Audit-Ready Output</h3>
+                        <p class="muted">Downloadable Markdown reports, RESTful JSON profiling endpoint, path-traversal hardening, and automated test coverage.</p>
+                    </article>
+                </div>
             </div>
-            <div class="tool-columns">
-                <article>
-                    <h3>Core Languages</h3>
-                    <p>{{ toolkit.core | join(', ') }}</p>
-                </article>
-                <article>
-                    <h3>Analytics Patterns</h3>
-                    <p>{{ toolkit.analytics | join(', ') }}</p>
-                </article>
-                <article>
-                    <h3>Favorite Platforms</h3>
-                    <p>{{ toolkit.platforms | join(', ') }}</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="data-lab" class="data-lab">
-            <div class="section-heading">
-                <p class="eyebrow">Bring Your Data</p>
-                <h2>Upload a CSV to see it come alive</h2>
-                <p>This explorer mirrors how I poke, prod, and sketch quick narratives the moment a file lands in my inbox.</p>
-            </div>
-            {% if upload_error %}
-            <div class="alert">{{ upload_error }}</div>
-            {% endif %}
-            <form class="upload-form" method="post" enctype="multipart/form-data">
-                <label for="file">Upload CSV</label>
-                <input id="file" type="file" name="file" accept=".csv" required>
-                <button type="submit" class="btn primary">Open in Explorer</button>
-            </form>
-            <p class="upload-note">Everything runs locally inside this session so your data stays on your machine.</p>
         </section>
     </main>
 
-    <footer id="contact">
-        <div>
-            <h3>Let’s talk about data experiments</h3>
-            <p>Ping me when you need an explorer for a sprint, a showcase, or a whimsical community demo.</p>
-        </div>
-        <div class="footer-actions">
-            <a class="btn secondary" href="mailto:sankalp2316@gmail.com">Email</a>
-            <a class="btn secondary" href="https://www.linkedin.com/in/sankalp-mishra" target="_blank" rel="noopener">LinkedIn</a>
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <div>
+                <strong>Sankalp Mishra</strong>
+                <span class="muted"> · Economics, Applied Mathematics &amp; Data Analytics</span>
+            </div>
+            <div class="footer-links">
+                <a href="mailto:mishrasankalp04@gmail.com">Email</a>
+                <a href="https://linkedin.com/in/sankalp2329" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://github.com/Sankalp232004" target="_blank" rel="noopener">GitHub</a>
+            </div>
         </div>
     </footer>
 </body>

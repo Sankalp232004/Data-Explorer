@@ -1,4 +1,14 @@
-venv/
-uploads/
 __pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+uploads/*
+!uploads/.gitkeep
+.env
 .DS_Store
+Thumbs.db

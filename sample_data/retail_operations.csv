@@ -1,0 +1,609 @@
+order_id,order_date,region,channel,category,units_sold,unit_price_usd,discount_pct,revenue_usd,gross_margin_pct,fulfillment_days
+ORD-10000,2025-05-03,West,Marketplace,Personal Care,12,20.49,0.0,245.89,45.2,
+ORD-10001,2025-12-17,West,Marketplace,Apparel,7,47.44,10.0,298.88,30.3,1.0
+ORD-10002,2025-08-19,North,Online,Grocery,13,17.12,0.0,222.5,36.5,3.4
+ORD-10003,2025-12-11,South,Online,Personal Care,10,17.95,0.0,179.53,32.0,2.6
+ORD-10004,2025-10-02,West,B2B Wholesale,Electronics,9,212.59,10.0,1722.0,27.4,2.0
+ORD-10005,2025-09-18,West,Retail Store,Grocery,12,16.25,10.0,175.52,34.8,7.3
+ORD-10006,2025-02-10,North,Retail Store,Personal Care,7,12.65,25.0,66.4,20.0,4.3
+ORD-10007,2025-01-26,East,Online,Personal Care,10,12.25,0.0,122.48,37.4,4.0
+ORD-10008,2025-01-17,West,Online,Electronics,4,179.45,0.0,717.78,32.7,4.4
+ORD-10009,2025-08-05,East,Retail Store,Apparel,13,45.35,25.0,442.15,18.0,4.2
+ORD-10010,2025-03-15,East,Marketplace,Apparel,9,46.76,,420.83,24.9,2.7
+ORD-10011,2025-12-28,West,Online,Grocery,11,15.89,0.0,174.77,21.1,1.9
+ORD-10012,2025-02-18,South,Marketplace,Personal Care,6,25.35,0.0,152.12,32.3,3.5
+ORD-10013,2025-12-12,South,Retail Store,Grocery,12,19.79,5.0,225.61,31.6,2.7
+ORD-10014,2025-09-01,North,Online,Apparel,1,34.67,25.0,26.0,11.9,0.6
+ORD-10015,2025-02-08,North,Online,Apparel,2,33.94,15.0,57.69,25.5,
+ORD-10016,2025-01-22,South,Online,Home & Kitchen,7,53.77,10.0,338.77,28.8,2.5
+ORD-10017,2025-05-25,South,Retail Store,Electronics,10,193.0,0.0,1930.01,20.0,5.6
+ORD-10018,2025-05-04,South,Retail Store,Grocery,11,20.98,5.0,986.58,25.3,3.5
+ORD-10019,2025-04-26,East,Retail Store,Home & Kitchen,6,66.02,5.0,376.32,33.9,1.7
+ORD-10020,2025-07-12,North,Online,Personal Care,9,8.99,0.0,80.91,36.5,1.4
+ORD-10021,2025-02-17,South,Retail Store,Apparel,8,27.55,0.0,220.42,26.5,6.4
+ORD-10022,2025-02-17,East,Retail Store,Grocery,13,12.67,,164.68,35.0,2.8
+ORD-10023,2025-09-11,West,Retail Store,Grocery,9,13.77,0.0,123.92,40.6,0.5
+ORD-10024,2025-12-28,West,Retail Store,Personal Care,6,21.55,,116.37,33.6,2.9
+ORD-10025,2025-04-10,North,Online,Electronics,13,181.74,10.0,2126.31,27.9,4.9
+ORD-10026,2025-12-07,South,Retail Store,Home & Kitchen,2,68.23,0.0,136.47,31.0,1.3
+ORD-10027,2025-05-06,West,Online,Electronics,13,227.22,5.0,2806.17,27.2,3.3
+ORD-10028,2025-05-03,South,Online,Electronics,3,149.58,15.0,381.43,28.8,3.5
+ORD-10029,2025-02-02,West,Online,Personal Care,4,18.83,10.0,67.77,29.8,1.4
+ORD-10030,2025-06-04,North,Retail Store,Personal Care,11,26.87,15.0,251.26,29.8,6.7
+ORD-10031,2025-07-01,North,Retail Store,Grocery,10,9.86,5.0,93.65,32.1,3.6
+ORD-10032,2025-08-31,West,Online,Apparel,13,52.68,15.0,582.07,31.1,2.5
+ORD-10033,2025-02-27,East,Marketplace,Apparel,10,49.23,0.0,492.31,34.6,
+ORD-10034,2025-03-10,West,Marketplace,Home & Kitchen,9,71.27,5.0,609.38,36.4,1.2
+ORD-10035,2025-06-07,East,Online,Electronics,5,251.47,0.0,1257.36,39.7,1.1
+ORD-10036,2025-01-26,West,Retail Store,Electronics,1,152.0,5.0,144.4,26.0,2.3
+ORD-10037,2025-02-22,East,Online,Home & Kitchen,2,112.12,,213.02,19.5,2.4
+ORD-10038,2025-08-18,North,B2B Wholesale,Apparel,4,45.29,0.0,181.18,44.0,2.7
+ORD-10039,2025-12-15,West,Online,Personal Care,1,16.34,15.0,13.89,27.4,7.1
+ORD-10040,2025-07-29,West,Online,Apparel,7,48.84,0.0,341.87,22.9,4.7
+ORD-10041,2025-02-22,West,Retail Store,Grocery,11,11.7,0.0,128.65,29.4,0.7
+ORD-10042,2025-12-28,North,Online,Personal Care,13,19.49,0.0,253.36,39.0,6.3
+ORD-10043,2025-07-10,South,Retail Store,Apparel,7,52.76,5.0,350.88,29.4,2.3
+ORD-10044,2025-09-19,North,Retail Store,Grocery,12,18.22,0.0,218.67,30.7,5.0
+ORD-10045,2025-03-13,North,Online,Grocery,13,13.51,5.0,166.86,40.4,2.4
+ORD-10046,2025-07-31,North,Retail Store,Apparel,12,59.85,0.0,718.19,27.2,3.4
+ORD-10047,2025-01-28,North,Marketplace,Apparel,7,61.89,15.0,368.25,20.6,1.3
+ORD-10048,2025-08-17,South,Marketplace,Personal Care,5,32.62,25.0,122.32,21.6,3.9
+ORD-10049,2025-03-15,North,Retail Store,Electronics,13,203.82,5.0,2517.22,33.8,5.4
+ORD-10050,2025-11-28,South,Online,Electronics,4,241.35,10.0,868.88,31.7,0.8
+ORD-10051,2025-01-20,East,Online,Electronics,6,95.36,15.0,486.36,31.7,5.4
+ORD-10052,2025-08-27,North,Marketplace,Personal Care,1,22.09,35.0,14.36,16.0,
+ORD-10053,2025-02-20,West,Retail Store,Personal Care,11,18.8,10.0,186.1,31.7,8.5
+ORD-10054,2025-09-08,West,Retail Store,Personal Care,9,24.72,25.0,166.83,18.6,5.1
+ORD-10055,2025-06-30,North,Marketplace,Personal Care,2,20.57,25.0,30.86,20.7,4.6
+ORD-10056,2025-12-20,North,Online,Apparel,3,46.01,15.0,117.32,26.4,
+ORD-10057,2025-08-26,East,Retail Store,Home & Kitchen,8,108.82,5.0,827.03,32.6,12.6
+ORD-10058,2025-05-16,South,Online,Electronics,8,172.36,0.0,1378.9,39.0,2.3
+ORD-10059,2025-02-01,North,Online,Electronics,11,198.62,0.0,2184.83,37.6,1.5
+ORD-10060,2025-08-06,South,Retail Store,Personal Care,4,22.61,5.0,85.9,31.5,2.0
+ORD-10061,2025-06-10,West,Online,Home & Kitchen,13,75.4,5.0,931.2,26.0,6.0
+ORD-10062,2025-01-20,South,B2B Wholesale,Home & Kitchen,6,74.11,5.0,422.43,31.7,3.4
+ORD-10063,2025-08-01,West,Online,Personal Care,11,26.69,,264.23,28.3,3.1
+ORD-10064,2025-03-18,North,Marketplace,Home & Kitchen,4,95.56,10.0,344.01,29.8,2.3
+ORD-10065,2025-03-27,East,Marketplace,Home & Kitchen,1,104.48,15.0,88.81,40.1,3.0
+ORD-10066,2025-01-04,South,Retail Store,Home & Kitchen,1,79.73,,79.73,30.6,2.2
+ORD-10067,2025-05-16,South,B2B Wholesale,Apparel,5,55.07,0.0,275.37,36.7,4.8
+ORD-10068,2025-03-21,North,Online,Electronics,13,128.21,15.0,1416.73,32.7,2.7
+ORD-10069,2025-01-27,South,Online,Apparel,1,46.95,15.0,39.9,26.4,2.0
+ORD-10070,2025-06-08,North,Online,Electronics,5,222.31,35.0,722.52,29.9,5.7
+ORD-10071,2025-03-22,North,Online,Apparel,2,58.39,15.0,99.27,23.3,1.5
+ORD-10072,2025-02-18,West,Marketplace,Grocery,13,16.85,25.0,164.25,22.4,3.4
+ORD-10073,2025-06-20,West,Retail Store,Apparel,9,58.64,0.0,527.73,28.8,0.6
+ORD-10074,2025-01-24,North,Online,Electronics,10,202.08,5.0,1919.8,29.0,1.1
+ORD-10075,2025-12-28,West,Online,Apparel,10,62.4,0.0,624.04,35.6,
+ORD-10076,2025-06-21,South,Retail Store,Apparel,9,51.47,10.0,416.93,34.0,2.2
+ORD-10077,2025-12-30,South,Retail Store,Personal Care,11,21.87,25.0,180.39,22.3,2.2
+ORD-10078,2025-11-18,East,Online,Home & Kitchen,1,80.21,0.0,80.21,42.2,5.1
+ORD-10079,2025-12-24,West,Marketplace,Personal Care,12,6.42,,69.3,27.9,5.3
+ORD-10080,2025-07-18,East,Retail Store,Personal Care,10,26.3,0.0,262.97,31.8,3.8
+ORD-10081,2025-06-04,West,Marketplace,Apparel,10,5.0,0.0,50.0,51.6,1.5
+ORD-10082,2025-09-20,North,Online,Grocery,6,9.11,0.0,54.64,36.6,2.9
+ORD-10083,2025-01-30,South,Retail Store,Electronics,11,200.33,0.0,2203.63,29.3,9.2
+ORD-10084,2025-11-03,West,Online,Electronics,5,201.49,25.0,755.58,15.7,11.9
+ORD-10085,2025-04-29,West,Online,Electronics,1,127.69,5.0,121.31,25.1,5.7
+ORD-10086,2025-01-03,West,Marketplace,Personal Care,12,19.73,15.0,201.22,31.8,1.5
+ORD-10087,2025-03-28,North,Retail Store,Home & Kitchen,4,99.36,10.0,357.68,26.1,3.0
+ORD-10088,2025-03-30,South,Online,Electronics,2,158.22,0.0,316.44,34.8,3.7
+ORD-10089,2025-01-06,West,Marketplace,Home & Kitchen,9,115.49,0.0,1039.45,33.6,3.3
+ORD-10090,2025-09-02,West,Online,Electronics,4,179.91,15.0,611.71,30.5,6.1
+ORD-10091,2025-02-04,North,Retail Store,Personal Care,12,26.45,0.0,317.38,28.5,5.0
+ORD-10092,2025-11-06,West,B2B Wholesale,Apparel,6,67.4,25.0,303.31,13.3,1.4
+ORD-10093,2025-06-15,South,Retail Store,Apparel,1,49.57,0.0,49.57,35.5,2.0
+ORD-10094,2025-09-20,East,Marketplace,Apparel,13,35.97,10.0,420.87,32.4,5.7
+ORD-10095,2025-05-04,South,Retail Store,Home & Kitchen,7,71.97,15.0,428.22,27.9,7.2
+ORD-10096,2025-02-18,East,Marketplace,Apparel,4,47.57,0.0,190.29,28.7,3.7
+ORD-10097,2025-03-07,North,Retail Store,Electronics,9,118.59,0.0,1067.28,38.4,7.8
+ORD-10098,2025-08-24,South,Retail Store,Electronics,7,168.49,35.0,766.62,9.9,3.4
+ORD-10099,2025-09-19,West,Online,Grocery,1,13.03,0.0,13.03,30.6,1.6
+ORD-10100,2025-04-08,West,Marketplace,Grocery,10,19.7,5.0,187.13,25.1,4.7
+ORD-10101,2025-05-11,South,Online,Personal Care,6,24.21,,137.98,39.7,15.0
+ORD-10102,2025-12-11,West,B2B Wholesale,Apparel,10,44.61,0.0,446.06,38.1,1.2
+ORD-10103,2025-11-07,East,Online,Grocery,12,15.58,,158.87,29.7,7.6
+ORD-10104,2025-05-31,South,Online,Personal Care,8,25.34,,172.3,33.9,4.5
+ORD-10105,2025-03-29,East,Marketplace,Personal Care,9,27.7,5.0,236.84,49.5,1.9
+ORD-10106,2025-04-20,West,Online,Apparel,4,36.0,15.0,122.41,14.6,0.6
+ORD-10107,2025-07-16,North,Online,Apparel,4,35.5,0.0,142.0,29.2,0.5
+ORD-10108,2025-07-26,South,Retail Store,Electronics,6,229.71,0.0,1378.26,30.0,2.2
+ORD-10109,2025-03-09,West,Online,Grocery,12,14.35,10.0,154.99,23.0,4.1
+ORD-10110,2025-01-25,North,Online,Apparel,7,31.0,35.0,141.04,7.7,5.5
+ORD-10111,2025-06-30,South,Retail Store,Electronics,5,199.97,0.0,999.86,32.1,6.2
+ORD-10112,2025-10-19,East,Online,Apparel,11,53.56,0.0,589.16,26.1,3.9
+ORD-10113,2025-02-25,South,Online,Home & Kitchen,12,45.68,,520.77,33.4,3.5
+ORD-10114,2025-05-30,West,Online,Electronics,12,190.33,15.0,1941.33,26.1,2.5
+ORD-10115,2025-02-28,North,Online,Grocery,4,18.94,0.0,75.77,37.1,4.1
+ORD-10116,2025-03-30,North,Online,Personal Care,10,26.25,5.0,249.34,34.6,2.0
+ORD-10117,2025-08-12,West,Online,Personal Care,8,27.79,10.0,200.1,32.4,1.2
+ORD-10118,2025-04-15,North,Retail Store,Apparel,6,31.15,5.0,177.55,28.8,3.3
+ORD-10119,2025-04-07,West,Retail Store,Home & Kitchen,6,80.12,0.0,480.75,47.8,5.2
+ORD-10120,2025-12-30,West,Online,Home & Kitchen,2,68.4,0.0,136.8,35.5,1.0
+ORD-10121,2025-03-04,North,Online,Personal Care,4,21.1,5.0,80.19,19.1,2.2
+ORD-10122,2025-03-11,West,Marketplace,Electronics,8,219.18,5.0,1665.73,24.7,3.3
+ORD-10123,2025-12-06,North,Retail Store,Apparel,12,65.75,15.0,670.66,14.4,
+ORD-10124,2025-07-20,West,Online,Electronics,12,260.75,10.0,2816.06,28.6,4.5
+ORD-10125,2025-01-16,South,Retail Store,Home & Kitchen,3,98.32,10.0,265.47,27.7,9.0
+ORD-10126,2025-06-05,West,Online,Apparel,9,46.68,35.0,273.1,11.7,0.5
+ORD-10127,2025-07-26,East,Marketplace,Electronics,2,195.87,5.0,372.16,44.3,9.3
+ORD-10128,2025-04-03,West,B2B Wholesale,Electronics,9,214.51,5.0,1834.04,34.8,8.8
+ORD-10129,2025-07-20,North,B2B Wholesale,Home & Kitchen,5,76.24,25.0,285.91,25.0,5.5
+ORD-10130,2025-08-25,West,Online,Electronics,6,185.88,0.0,1115.31,27.9,3.7
+ORD-10131,2025-04-02,West,Online,Grocery,10,19.3,10.0,173.66,22.0,2.0
+ORD-10132,2025-10-24,North,Online,Home & Kitchen,6,72.9,15.0,371.81,26.0,5.5
+ORD-10133,2025-06-15,South,Online,Apparel,11,39.25,0.0,431.73,35.1,3.8
+ORD-10134,2025-12-18,East,Online,Home & Kitchen,7,66.33,5.0,441.11,19.2,2.6
+ORD-10135,2025-02-02,West,Retail Store,Electronics,13,208.53,0.0,2710.84,32.8,5.4
+ORD-10136,2025-04-29,West,Online,Grocery,9,16.01,0.0,144.11,34.1,6.0
+ORD-10137,2025-09-21,South,B2B Wholesale,Home & Kitchen,4,80.29,5.0,305.12,29.9,7.2
+ORD-10138,2025-11-23,North,Online,Personal Care,11,28.02,0.0,308.23,28.7,1.8
+ORD-10139,2025-03-22,,Online,Electronics,6,163.13,15.0,831.97,22.2,6.7
+ORD-10140,2025-12-24,South,Marketplace,Home & Kitchen,7,87.99,25.0,461.95,19.1,2.6
+ORD-10141,2025-03-12,North,Retail Store,Home & Kitchen,2,81.01,15.0,137.71,26.3,3.7
+ORD-10142,2025-06-01,South,Online,Grocery,2,11.06,0.0,22.12,37.9,4.1
+ORD-10143,2025-04-25,North,Retail Store,Home & Kitchen,8,100.68,0.0,805.46,41.0,6.3
+ORD-10144,2025-06-04,North,Online,Home & Kitchen,3,64.74,0.0,194.21,32.1,5.0
+ORD-10145,2025-11-26,West,Online,Apparel,13,28.14,0.0,365.81,31.0,2.5
+ORD-10146,2025-09-25,South,Retail Store,Apparel,12,35.46,25.0,319.14,23.1,0.5
+ORD-10147,2025-10-18,West,Online,Home & Kitchen,10,55.11,5.0,523.55,35.2,4.4
+ORD-10148,2025-04-03,South,Retail Store,Apparel,10,48.63,0.0,486.26,31.2,3.6
+ORD-10149,2025-12-12,,Online,Electronics,8,167.68,15.0,1140.2,30.9,1.2
+ORD-10150,2025-06-08,South,Retail Store,Grocery,1,14.65,5.0,13.92,37.6,3.9
+ORD-10151,2025-08-26,West,Marketplace,Grocery,6,18.48,0.0,110.87,42.4,3.2
+ORD-10152,2025-09-12,West,Online,Electronics,7,195.29,0.0,1367.06,45.6,7.2
+ORD-10153,2025-08-30,North,Online,Home & Kitchen,12,79.85,10.0,862.35,22.9,9.7
+ORD-10154,2025-08-08,North,Retail Store,Electronics,3,198.44,15.0,506.03,25.8,5.9
+ORD-10155,2025-06-25,East,Marketplace,Personal Care,7,27.7,0.0,193.88,34.1,3.1
+ORD-10156,2025-08-25,North,Retail Store,Apparel,5,22.7,25.0,85.14,19.6,3.4
+ORD-10157,2025-11-27,East,Retail Store,Personal Care,2,21.81,15.0,37.08,21.5,1.8
+ORD-10158,2025-05-23,West,Online,Personal Care,2,10.92,15.0,18.56,16.1,2.1
+ORD-10159,2025-07-06,North,Online,Personal Care,5,24.22,0.0,121.08,34.6,3.0
+ORD-10160,2025-03-07,West,Retail Store,Electronics,2,179.79,0.0,359.58,29.0,2.8
+ORD-10161,2025-05-10,South,Online,Grocery,1,20.18,15.0,17.15,26.3,1.1
+ORD-10162,2025-10-09,West,Marketplace,Apparel,5,62.25,0.0,311.26,28.8,7.2
+ORD-10163,2025-08-22,West,Online,Electronics,3,189.12,10.0,510.64,21.4,7.8
+ORD-10164,2025-03-19,South,Online,Home & Kitchen,8,64.74,15.0,440.25,27.3,7.1
+ORD-10165,2025-07-19,North,Retail Store,Apparel,1,53.82,0.0,53.82,35.0,8.0
+ORD-10166,2025-10-24,West,Retail Store,Grocery,4,13.89,15.0,47.22,29.5,11.3
+ORD-10167,2025-02-15,West,Retail Store,Grocery,6,15.99,25.0,71.97,34.5,1.8
+ORD-10168,2025-01-23,North,Retail Store,Apparel,13,59.83,10.0,700.05,30.3,11.1
+ORD-10169,2025-05-24,West,B2B Wholesale,Grocery,9,13.77,5.0,117.72,34.4,2.5
+ORD-10170,2025-08-28,West,Marketplace,Apparel,12,57.67,15.0,588.22,18.7,4.9
+ORD-10171,2025-04-25,North,Marketplace,Home & Kitchen,5,86.53,5.0,411.03,22.9,0.9
+ORD-10172,2025-10-27,West,Retail Store,Apparel,6,36.54,10.0,197.33,38.8,2.3
+ORD-10173,2025-11-06,North,Retail Store,Grocery,6,19.9,15.0,101.47,19.7,6.0
+ORD-10174,2025-07-14,North,Retail Store,Electronics,12,211.44,10.0,2283.5,21.7,5.0
+ORD-10175,2025-05-19,West,Retail Store,Electronics,13,184.59,0.0,2399.63,33.7,2.5
+ORD-10176,2025-01-16,West,Online,Apparel,13,38.85,0.0,505.08,33.4,3.4
+ORD-10177,2025-10-27,West,Retail Store,Grocery,10,12.56,0.0,125.63,28.1,2.1
+ORD-10178,2025-11-23,West,Online,Grocery,7,13.85,5.0,92.1,29.3,6.0
+ORD-10179,2025-06-11,West,Online,Personal Care,8,27.26,5.0,207.14,39.2,7.5
+ORD-10180,2025-07-08,East,Marketplace,Grocery,13,12.18,10.0,142.48,23.3,1.8
+ORD-10181,2025-10-03,South,Online,Grocery,4,17.75,5.0,67.45,22.2,3.2
+ORD-10182,2025-09-11,North,Retail Store,Home & Kitchen,5,51.03,15.0,216.87,31.9,1.1
+ORD-10183,2025-02-19,,Retail Store,Apparel,12,45.55,25.0,409.96,23.4,3.8
+ORD-10184,2025-09-03,North,Online,Personal Care,6,24.66,0.0,147.95,30.0,4.5
+ORD-10185,2025-12-04,South,Marketplace,Personal Care,4,38.67,10.0,139.21,18.2,4.0
+ORD-10186,2025-10-02,,Online,Apparel,8,31.47,10.0,226.6,23.7,4.3
+ORD-10187,2025-06-25,West,Marketplace,Electronics,5,246.24,5.0,1169.64,30.9,3.0
+ORD-10188,2025-07-10,West,Marketplace,Personal Care,12,24.9,0.0,298.79,41.6,3.0
+ORD-10189,2025-04-05,West,Online,Apparel,12,52.93,15.0,539.93,19.0,2.9
+ORD-10190,2025-08-30,West,Online,Grocery,4,16.47,35.0,42.83,14.2,2.2
+ORD-10191,2025-03-30,,Online,Apparel,7,53.34,10.0,336.02,32.9,2.4
+ORD-10192,2025-05-05,East,Online,Electronics,13,173.08,25.0,1687.57,4.8,4.4
+ORD-10193,2025-04-07,West,Online,Grocery,10,21.82,35.0,141.81,21.5,7.2
+ORD-10194,2025-05-03,North,B2B Wholesale,Electronics,3,159.46,5.0,454.46,23.6,1.6
+ORD-10195,2025-05-14,North,Online,Electronics,8,230.95,10.0,1662.84,30.7,3.0
+ORD-10196,2025-01-31,North,Marketplace,Home & Kitchen,9,62.08,5.0,530.78,32.9,1.3
+ORD-10197,2025-09-19,North,Online,Grocery,9,15.76,35.0,92.19,21.8,2.3
+ORD-10198,2025-06-10,West,B2B Wholesale,Electronics,1,131.76,0.0,131.76,37.6,2.6
+ORD-10199,2025-12-13,South,Online,Apparel,4,53.46,5.0,203.15,15.8,3.6
+ORD-10200,2025-03-08,East,Retail Store,Personal Care,12,32.67,15.0,333.24,20.6,3.5
+ORD-10201,2025-09-02,South,Retail Store,Grocery,4,15.69,0.0,62.76,34.9,3.2
+ORD-10202,2025-03-07,South,Online,Home & Kitchen,4,70.36,15.0,239.22,24.5,4.2
+ORD-10203,2025-07-19,North,Marketplace,Electronics,5,129.84,5.0,2775.38,34.4,1.7
+ORD-10204,2025-06-29,West,Online,Electronics,3,169.68,35.0,330.88,19.9,3.6
+ORD-10205,2025-06-13,West,Retail Store,Apparel,3,28.89,25.0,64.99,24.2,5.1
+ORD-10206,2025-08-27,North,Retail Store,Electronics,5,138.92,0.0,694.6,32.6,1.7
+ORD-10207,2025-10-30,West,Retail Store,Personal Care,12,25.36,15.0,258.68,13.7,0.7
+ORD-10208,2025-04-26,South,Online,Electronics,1,239.36,0.0,239.36,31.0,5.9
+ORD-10209,2025-11-07,North,Online,Home & Kitchen,4,125.97,10.0,453.49,31.2,
+ORD-10210,2025-03-09,North,Online,Personal Care,1,20.48,10.0,18.43,21.4,2.2
+ORD-10211,2025-04-17,,Online,Home & Kitchen,8,100.55,15.0,683.76,29.9,5.0
+ORD-10212,2025-04-24,East,Online,Electronics,4,190.97,0.0,763.88,39.9,1.6
+ORD-10213,2025-12-14,West,B2B Wholesale,Grocery,11,15.4,0.0,169.35,34.8,5.7
+ORD-10214,2025-02-13,West,Retail Store,Personal Care,8,26.6,10.0,191.49,8.6,2.0
+ORD-10215,2025-05-25,West,Retail Store,Personal Care,11,24.37,10.0,241.28,20.2,1.8
+ORD-10216,2025-06-04,South,Online,Electronics,9,184.97,5.0,1581.47,43.5,1.3
+ORD-10217,2025-10-20,East,Online,Electronics,6,161.63,0.0,4363.88,30.4,2.0
+ORD-10218,2025-06-27,West,Retail Store,Grocery,12,10.41,0.0,124.89,21.1,4.6
+ORD-10219,2025-12-19,East,Online,Apparel,7,29.48,15.0,175.39,33.8,2.2
+ORD-10220,2025-09-28,West,Online,Apparel,13,55.84,0.0,725.91,34.1,5.9
+ORD-10221,2025-09-14,South,Retail Store,Home & Kitchen,13,68.88,5.0,850.68,38.4,3.3
+ORD-10222,2025-10-02,West,Retail Store,Personal Care,8,20.42,25.0,122.54,22.1,3.5
+ORD-10223,2025-02-28,North,B2B Wholesale,Grocery,9,16.03,0.0,144.31,37.0,1.7
+ORD-10224,2025-06-13,South,Online,Apparel,4,57.54,10.0,207.14,30.9,6.5
+ORD-10225,2025-08-02,North,Retail Store,Grocery,11,16.72,0.0,183.94,38.5,5.1
+ORD-10226,2025-03-18,West,Online,Electronics,9,150.48,15.0,1151.15,40.6,5.0
+ORD-10227,2025-02-13,South,Online,Home & Kitchen,12,96.69,10.0,1044.21,34.8,2.9
+ORD-10228,2025-02-19,East,Retail Store,Home & Kitchen,4,103.21,25.0,309.64,10.0,1.2
+ORD-10229,2025-10-16,North,Online,Electronics,11,202.26,0.0,2224.81,36.9,3.6
+ORD-10230,2025-08-28,South,Retail Store,Electronics,7,223.81,5.0,1488.37,38.7,4.5
+ORD-10231,2025-04-13,South,Online,Apparel,3,62.9,15.0,160.4,33.6,4.5
+ORD-10232,2025-09-27,West,Online,Grocery,3,20.52,0.0,61.56,31.2,4.1
+ORD-10233,2025-09-11,East,B2B Wholesale,Home & Kitchen,8,85.36,0.0,682.89,41.6,4.0
+ORD-10234,2025-10-26,West,Online,Grocery,5,18.39,0.0,91.97,40.0,2.0
+ORD-10235,2025-11-29,South,Marketplace,Grocery,2,18.08,25.0,27.12,37.0,2.0
+ORD-10236,2025-11-19,West,Online,Home & Kitchen,6,53.7,10.0,289.98,23.6,
+ORD-10237,2025-03-08,West,B2B Wholesale,Personal Care,9,28.2,10.0,228.46,25.2,6.0
+ORD-10238,2025-10-08,North,Online,Electronics,5,118.99,10.0,535.45,26.5,9.4
+ORD-10239,2025-05-24,North,Online,Electronics,13,144.24,5.0,1781.4,28.1,14.8
+ORD-10240,2025-05-28,South,Marketplace,Grocery,11,21.21,5.0,221.69,25.5,3.7
+ORD-10241,2025-08-25,East,Online,Personal Care,7,29.04,5.0,193.12,13.3,4.0
+ORD-10242,2025-08-08,West,Online,Apparel,13,65.85,10.0,770.43,25.7,2.9
+ORD-10243,2025-06-03,West,B2B Wholesale,Home & Kitchen,6,68.97,0.0,413.84,36.4,3.7
+ORD-10244,2025-12-31,North,Retail Store,Home & Kitchen,2,52.68,25.0,79.03,17.0,1.6
+ORD-10245,2025-03-05,North,Retail Store,Grocery,1,15.04,15.0,12.78,38.3,2.9
+ORD-10246,2025-02-05,North,Retail Store,Home & Kitchen,13,75.89,0.0,986.54,34.1,1.8
+ORD-10247,2025-01-11,South,Marketplace,Apparel,13,48.95,10.0,572.69,36.9,2.6
+ORD-10248,2025-10-25,South,Marketplace,Apparel,10,61.6,0.0,616.04,35.7,1.9
+ORD-10249,2025-05-29,West,Retail Store,Apparel,2,43.66,35.0,56.76,20.1,4.5
+ORD-10250,2025-06-09,North,Online,Personal Care,4,26.11,25.0,78.34,22.1,4.8
+ORD-10251,2025-08-25,North,Online,Grocery,1,12.05,25.0,9.03,29.1,3.9
+ORD-10252,2025-06-08,North,Retail Store,Apparel,1,53.4,0.0,53.4,34.4,2.0
+ORD-10253,2025-07-29,West,Marketplace,Apparel,4,48.04,0.0,192.15,37.2,1.3
+ORD-10254,2025-01-22,North,Retail Store,Apparel,8,39.0,0.0,312.02,36.4,4.9
+ORD-10255,2025-02-27,North,Online,Personal Care,1,22.59,,22.59,32.1,3.3
+ORD-10256,2025-12-07,West,Online,Grocery,13,15.26,0.0,198.42,36.6,0.7
+ORD-10257,2025-06-14,South,Retail Store,Electronics,6,167.84,0.0,1007.06,48.5,3.6
+ORD-10258,2025-03-03,West,Marketplace,Electronics,4,259.71,35.0,675.25,13.0,4.0
+ORD-10259,2025-05-15,North,Online,Home & Kitchen,7,72.18,0.0,505.25,36.7,0.9
+ORD-10260,2025-05-03,North,Retail Store,Electronics,11,169.02,0.0,1859.27,42.2,4.5
+ORD-10261,2025-04-11,East,Marketplace,Grocery,5,7.61,15.0,32.34,33.2,1.1
+ORD-10262,2025-04-18,West,B2B Wholesale,Apparel,1,37.27,10.0,33.54,28.6,1.9
+ORD-10263,2025-09-24,West,Online,Electronics,1,168.16,15.0,142.94,10.3,1.1
+ORD-10264,2025-02-08,West,B2B Wholesale,Grocery,12,13.26,10.0,143.17,31.9,1.7
+ORD-10265,2025-04-24,North,Retail Store,Electronics,2,242.18,25.0,363.27,5.8,
+ORD-10266,2025-06-20,West,Marketplace,Apparel,9,46.02,10.0,372.77,38.1,6.0
+ORD-10267,2025-07-17,South,Online,Electronics,5,237.98,5.0,1130.4,32.4,2.8
+ORD-10268,2025-11-18,West,Retail Store,Electronics,11,182.78,10.0,1809.49,35.0,2.4
+ORD-10269,2025-12-03,West,Retail Store,Electronics,1,181.68,5.0,172.59,25.4,6.3
+ORD-10270,2025-04-19,North,Online,Electronics,12,176.0,0.0,2112.05,23.9,6.1
+ORD-10271,2025-07-16,South,Retail Store,Electronics,10,180.17,5.0,1711.62,32.9,2.5
+ORD-10272,2025-01-09,South,Retail Store,Electronics,6,257.35,0.0,1544.07,33.8,3.9
+ORD-10273,2025-08-14,,Retail Store,Home & Kitchen,3,31.09,15.0,79.27,22.6,2.2
+ORD-10274,2025-02-25,North,Online,Personal Care,13,11.99,0.0,155.88,34.6,3.0
+ORD-10275,2025-01-27,South,Retail Store,Apparel,4,41.48,0.0,165.93,52.0,1.5
+ORD-10276,2025-09-03,South,Online,Apparel,7,48.17,0.0,337.22,39.4,4.3
+ORD-10277,2025-03-07,West,B2B Wholesale,Home & Kitchen,6,86.77,15.0,442.51,32.6,6.5
+ORD-10278,2025-06-24,North,B2B Wholesale,Grocery,3,17.89,0.0,53.68,39.5,5.8
+ORD-10279,2025-02-06,South,Online,Grocery,6,14.46,10.0,78.1,38.1,3.4
+ORD-10280,2025-09-30,West,Online,Electronics,2,225.86,15.0,383.96,24.5,0.7
+ORD-10281,2025-10-07,South,Online,Electronics,1,226.36,0.0,226.36,20.6,2.1
+ORD-10282,2025-07-29,North,Retail Store,Apparel,4,50.21,15.0,170.71,24.5,3.0
+ORD-10283,2025-11-02,North,Marketplace,Apparel,2,59.55,0.0,119.1,39.3,1.1
+ORD-10284,2025-06-09,West,Retail Store,Home & Kitchen,6,79.04,0.0,474.26,27.7,1.0
+ORD-10285,2025-03-10,South,Online,Apparel,12,41.26,10.0,445.63,27.4,7.5
+ORD-10286,2025-02-25,East,Online,Electronics,3,211.4,25.0,475.65,15.8,5.4
+ORD-10287,2025-03-22,West,Online,Apparel,1,49.33,0.0,49.33,43.8,4.5
+ORD-10288,2025-03-15,North,Marketplace,Home & Kitchen,2,74.02,10.0,133.24,33.4,5.0
+ORD-10289,2025-04-28,West,Retail Store,Electronics,7,246.28,0.0,1723.98,38.2,1.3
+ORD-10290,2025-03-20,West,Retail Store,Grocery,4,6.2,10.0,22.31,32.5,1.7
+ORD-10291,2025-08-04,East,Online,Electronics,7,116.2,10.0,732.09,28.3,3.7
+ORD-10292,2025-02-24,North,B2B Wholesale,Grocery,1,11.25,10.0,10.13,29.8,3.9
+ORD-10293,2025-08-15,North,Online,Electronics,5,163.65,10.0,736.44,20.8,1.1
+ORD-10294,2025-05-02,West,Marketplace,Grocery,6,14.98,0.0,89.89,19.8,3.6
+ORD-10295,2025-09-08,East,Marketplace,Grocery,6,9.97,10.0,53.84,29.5,3.1
+ORD-10296,2025-07-07,West,Retail Store,Grocery,8,12.06,10.0,86.83,30.6,5.7
+ORD-10297,2025-11-27,South,Marketplace,Grocery,11,12.56,,124.31,36.4,4.0
+ORD-10298,2025-06-10,West,Online,Personal Care,7,38.74,0.0,271.21,44.2,8.1
+ORD-10299,2025-04-18,West,Retail Store,Personal Care,11,34.81,5.0,363.77,41.5,2.5
+ORD-10300,2025-08-04,South,Online,Personal Care,7,21.53,5.0,143.17,24.8,1.4
+ORD-10301,2025-08-29,West,Retail Store,Electronics,4,163.64,0.0,654.56,31.7,7.9
+ORD-10302,2025-06-10,South,Online,Home & Kitchen,3,52.74,0.0,158.22,37.1,4.1
+ORD-10303,2025-07-24,West,Online,Home & Kitchen,5,38.7,5.0,183.82,47.7,3.1
+ORD-10304,2025-06-21,South,Online,Grocery,8,15.53,10.0,111.83,38.1,1.7
+ORD-10305,2025-04-22,South,Online,Home & Kitchen,4,55.54,0.0,222.16,41.3,2.5
+ORD-10306,2025-04-25,South,Retail Store,Apparel,12,46.98,15.0,479.21,23.2,2.4
+ORD-10307,2025-11-28,West,Retail Store,Home & Kitchen,7,44.4,5.0,295.23,25.5,1.3
+ORD-10308,2025-09-04,South,Online,Apparel,12,38.86,15.0,396.33,30.9,0.5
+ORD-10309,2025-02-04,East,B2B Wholesale,Electronics,9,186.69,5.0,1596.18,24.1,2.4
+ORD-10310,2025-12-18,West,B2B Wholesale,Home & Kitchen,5,80.77,,383.68,29.7,
+ORD-10311,2025-09-17,West,Online,Apparel,3,53.01,10.0,143.13,27.8,6.8
+ORD-10312,2025-01-19,South,Online,Apparel,10,32.15,25.0,241.16,30.6,5.8
+ORD-10313,2025-09-23,West,Retail Store,Apparel,5,58.26,5.0,276.72,28.9,6.0
+ORD-10314,2025-08-04,South,Marketplace,Apparel,4,38.4,5.0,145.91,15.4,1.5
+ORD-10315,2025-12-01,South,Online,Apparel,13,55.59,10.0,650.45,31.8,3.8
+ORD-10316,2025-06-28,West,Marketplace,Apparel,7,47.87,10.0,1357.2,24.0,4.5
+ORD-10317,2025-07-09,North,Online,Personal Care,1,15.74,0.0,15.74,34.3,4.7
+ORD-10318,2025-04-25,North,Online,Apparel,7,44.21,5.0,293.97,30.7,3.0
+ORD-10319,2025-04-28,West,Retail Store,Grocery,6,17.46,5.0,99.53,29.5,3.5
+ORD-10320,2025-08-14,East,Retail Store,Grocery,12,18.45,25.0,166.07,25.4,5.7
+ORD-10321,2025-10-30,West,Marketplace,Home & Kitchen,10,71.39,5.0,678.22,21.3,4.4
+ORD-10322,2025-11-22,North,Online,Apparel,3,66.38,5.0,189.19,27.9,4.9
+ORD-10323,2025-10-09,South,Online,Home & Kitchen,2,92.64,35.0,120.43,19.2,2.3
+ORD-10324,2025-08-11,West,Online,Grocery,8,14.97,5.0,113.8,27.3,4.7
+ORD-10325,2025-07-02,South,Online,Personal Care,1,28.5,0.0,28.5,23.5,3.5
+ORD-10326,2025-05-04,West,Online,Grocery,5,23.74,0.0,118.68,38.3,5.4
+ORD-10327,2025-10-08,North,Retail Store,Home & Kitchen,2,110.27,0.0,220.54,41.3,2.0
+ORD-10328,2025-04-27,West,Retail Store,Home & Kitchen,1,51.28,0.0,51.28,33.7,5.1
+ORD-10329,2025-04-08,South,Retail Store,Apparel,12,36.88,5.0,420.45,18.5,2.6
+ORD-10330,2025-11-13,South,Online,Personal Care,2,32.91,15.0,55.95,30.3,5.1
+ORD-10331,2025-08-04,South,Online,Electronics,1,132.38,10.0,119.14,17.7,3.8
+ORD-10332,2025-05-10,East,Retail Store,Personal Care,13,16.06,,208.84,36.0,3.3
+ORD-10333,2025-11-12,South,Online,Grocery,3,14.06,10.0,37.95,22.7,2.7
+ORD-10334,2025-12-18,South,Marketplace,Electronics,11,198.91,0.0,2188.01,26.5,3.1
+ORD-10335,2025-04-27,North,Online,Home & Kitchen,1,72.11,25.0,54.08,17.4,2.4
+ORD-10336,2025-07-10,East,Retail Store,Electronics,2,150.72,0.0,301.45,32.8,2.6
+ORD-10337,2025-06-26,South,Marketplace,Personal Care,2,19.95,10.0,35.92,24.3,4.3
+ORD-10338,2025-09-14,East,Retail Store,Electronics,10,147.94,0.0,1479.45,37.8,
+ORD-10339,2025-12-14,West,Retail Store,Grocery,9,12.48,10.0,101.1,25.6,5.1
+ORD-10340,2025-07-20,North,Retail Store,Electronics,7,282.67,5.0,1879.78,37.6,5.1
+ORD-10341,2025-10-19,South,Online,Grocery,4,17.19,15.0,58.45,27.6,2.7
+ORD-10342,2025-08-06,West,Retail Store,Grocery,2,19.55,0.0,39.09,29.5,3.6
+ORD-10343,2025-11-20,West,Marketplace,Home & Kitchen,8,64.95,25.0,389.71,14.6,1.6
+ORD-10344,2025-05-28,East,B2B Wholesale,Personal Care,3,22.88,5.0,65.22,20.5,4.1
+ORD-10345,2025-05-21,North,Retail Store,Personal Care,8,19.72,15.0,134.09,27.6,1.8
+ORD-10346,2025-06-04,West,Online,Grocery,9,5.39,15.0,41.26,23.4,0.5
+ORD-10347,2025-12-30,West,Marketplace,Apparel,12,31.46,35.0,245.42,2.0,6.6
+ORD-10348,2025-08-12,North,Retail Store,Home & Kitchen,7,40.5,0.0,283.52,30.5,1.5
+ORD-10349,2025-02-25,South,Online,Electronics,1,78.76,0.0,78.76,28.1,3.1
+ORD-10350,2025-01-15,East,Online,Home & Kitchen,4,51.89,0.0,207.54,44.2,3.6
+ORD-10351,2025-07-09,East,Online,Electronics,12,239.62,0.0,2875.48,22.9,4.3
+ORD-10352,2025-10-22,South,Retail Store,Home & Kitchen,7,73.18,10.0,461.02,19.1,3.2
+ORD-10353,2025-06-24,South,Online,Home & Kitchen,9,97.88,35.0,572.57,22.0,3.9
+ORD-10354,2025-07-24,West,Online,Home & Kitchen,6,81.6,35.0,318.25,23.6,2.7
+ORD-10355,2025-10-19,South,Online,Home & Kitchen,3,88.48,5.0,252.16,26.4,1.0
+ORD-10356,2025-07-08,West,B2B Wholesale,Personal Care,12,18.59,10.0,200.82,24.4,3.2
+ORD-10357,2025-11-28,West,Online,Personal Care,11,27.14,15.0,253.79,29.8,4.7
+ORD-10358,2025-08-21,East,Online,Home & Kitchen,13,87.48,25.0,852.94,5.1,1.5
+ORD-10359,2025-09-24,East,Retail Store,Home & Kitchen,12,63.33,0.0,759.98,21.9,3.7
+ORD-10360,2025-10-13,West,Online,Grocery,4,18.24,,69.31,29.4,9.0
+ORD-10361,2025-08-17,South,B2B Wholesale,Electronics,4,205.48,15.0,698.63,35.8,3.0
+ORD-10362,2025-01-19,North,B2B Wholesale,Electronics,4,155.27,0.0,621.08,31.2,3.1
+ORD-10363,2025-06-06,West,Online,Electronics,12,129.48,5.0,1476.02,31.9,0.9
+ORD-10364,2025-02-21,West,Retail Store,Personal Care,8,16.9,35.0,87.86,22.1,1.4
+ORD-10365,2025-07-06,West,Online,Apparel,6,49.04,35.0,191.25,28.4,1.8
+ORD-10366,2025-02-22,North,Online,Personal Care,13,25.96,25.0,253.13,16.5,4.6
+ORD-10367,2025-07-05,North,Online,Personal Care,8,19.24,15.0,130.86,25.6,1.6
+ORD-10368,2025-05-06,North,Online,Apparel,12,48.32,0.0,579.83,45.8,0.6
+ORD-10369,2025-01-08,West,Online,Grocery,13,18.28,0.0,237.67,24.1,4.1
+ORD-10370,2025-02-15,East,Retail Store,Personal Care,2,27.71,5.0,52.65,37.9,1.9
+ORD-10371,2025-07-03,South,Online,Apparel,5,66.62,10.0,299.8,21.9,0.9
+ORD-10372,2025-01-29,East,Online,Apparel,10,63.32,5.0,2707.11,31.9,4.9
+ORD-10373,2025-11-09,West,Retail Store,Apparel,11,35.98,10.0,356.25,26.9,2.5
+ORD-10374,2025-10-04,South,Retail Store,Electronics,2,255.76,5.0,485.95,25.0,4.3
+ORD-10375,2025-09-16,South,Online,Electronics,5,156.11,10.0,702.48,22.1,0.9
+ORD-10376,2025-03-04,West,Online,Grocery,8,20.18,0.0,161.44,35.8,0.5
+ORD-10377,2025-10-18,West,Online,Apparel,11,48.82,,536.97,40.5,3.5
+ORD-10378,2025-08-20,West,Online,Apparel,2,43.05,0.0,86.11,33.2,1.4
+ORD-10379,2025-05-23,West,Marketplace,Personal Care,8,13.15,0.0,105.23,34.5,3.4
+ORD-10380,2025-01-01,North,B2B Wholesale,Home & Kitchen,4,70.83,15.0,240.81,29.5,3.5
+ORD-10381,2025-07-13,West,Online,Grocery,3,9.76,,27.82,24.9,3.2
+ORD-10382,2025-10-18,West,Online,Personal Care,7,29.8,0.0,208.63,38.8,6.0
+ORD-10383,2025-01-13,South,Retail Store,Home & Kitchen,6,102.06,15.0,520.51,31.1,13.6
+ORD-10384,2025-01-20,West,Retail Store,Apparel,9,38.44,10.0,311.34,45.4,4.0
+ORD-10385,2025-05-20,North,Online,Grocery,5,17.21,0.0,86.04,31.6,9.0
+ORD-10386,2025-07-06,South,Online,Personal Care,11,19.65,0.0,216.12,31.0,2.5
+ORD-10387,2025-06-23,West,Retail Store,Grocery,2,13.49,0.0,26.97,39.0,1.2
+ORD-10388,2025-06-05,West,Retail Store,Electronics,12,214.85,10.0,2320.4,33.8,2.0
+ORD-10389,2025-04-04,West,Online,Grocery,1,15.85,0.0,15.85,30.5,2.6
+ORD-10390,2025-01-22,West,Online,Home & Kitchen,10,106.18,0.0,1061.83,31.4,
+ORD-10391,2025-01-12,North,Online,Electronics,5,158.3,0.0,791.5,37.5,3.3
+ORD-10392,2025-02-06,West,Online,Home & Kitchen,5,92.49,10.0,416.19,23.1,6.1
+ORD-10393,2025-09-09,West,Retail Store,Personal Care,1,24.58,0.0,24.58,31.3,2.4
+ORD-10394,2025-10-14,East,Retail Store,Electronics,10,215.81,15.0,1834.39,26.3,2.2
+ORD-10395,2025-06-08,East,Retail Store,Apparel,3,42.63,0.0,127.9,40.5,0.9
+ORD-10396,2025-01-29,West,Online,Grocery,9,15.8,10.0,127.99,24.6,9.3
+ORD-10397,2025-06-01,West,Online,Apparel,10,46.61,5.0,442.83,19.3,7.4
+ORD-10398,2025-12-26,North,Marketplace,Apparel,11,37.97,5.0,396.76,18.8,
+ORD-10399,2025-04-02,South,Retail Store,Apparel,10,55.94,0.0,559.45,25.8,2.7
+ORD-10400,2025-06-29,South,Online,Apparel,4,55.8,15.0,189.73,17.2,3.4
+ORD-10401,2025-07-16,West,Online,Grocery,10,18.37,25.0,137.81,19.2,1.1
+ORD-10402,2025-05-01,West,Marketplace,Personal Care,11,33.22,0.0,365.44,26.3,4.3
+ORD-10403,2025-06-09,North,Marketplace,Electronics,5,245.22,0.0,1226.1,29.4,7.0
+ORD-10404,2025-06-22,East,Marketplace,Grocery,2,14.5,25.0,21.75,15.2,7.2
+ORD-10405,2025-06-23,East,Retail Store,Grocery,12,17.49,5.0,199.41,28.4,0.9
+ORD-10406,2025-09-19,West,Retail Store,Apparel,2,40.52,0.0,81.03,42.6,6.1
+ORD-10407,2025-08-01,North,Retail Store,Grocery,8,16.09,0.0,128.75,38.3,1.1
+ORD-10408,2025-01-20,West,Online,Electronics,4,153.01,,550.84,28.6,0.5
+ORD-10409,2025-01-03,South,Retail Store,Grocery,2,22.48,10.0,40.46,25.5,6.2
+ORD-10410,2025-05-30,East,Retail Store,Personal Care,11,26.18,10.0,259.2,25.7,2.2
+ORD-10411,2025-11-28,North,Online,Personal Care,2,22.69,25.0,34.04,22.4,5.7
+ORD-10412,2025-01-14,West,Marketplace,Electronics,9,233.71,5.0,1998.24,35.0,5.4
+ORD-10413,2025-01-26,North,Online,Grocery,10,7.32,0.0,73.18,28.1,5.0
+ORD-10414,2025-09-05,North,Online,Electronics,1,89.37,5.0,84.9,31.5,3.4
+ORD-10415,2025-06-14,South,Online,Apparel,3,57.55,5.0,164.02,18.0,1.2
+ORD-10416,2025-03-26,North,Marketplace,Electronics,11,182.72,0.0,2009.93,35.4,2.6
+ORD-10417,2025-03-17,East,B2B Wholesale,Personal Care,7,25.5,0.0,178.52,39.0,7.3
+ORD-10418,2025-08-31,West,Retail Store,Electronics,2,120.31,5.0,228.59,29.4,5.8
+ORD-10419,2025-07-11,West,B2B Wholesale,Grocery,13,15.91,10.0,186.11,40.3,2.7
+ORD-10420,2025-08-21,West,Marketplace,Personal Care,4,36.02,0.0,144.08,28.3,2.7
+ORD-10421,2025-04-13,West,Marketplace,Electronics,1,217.09,5.0,206.23,32.7,4.7
+ORD-10422,2025-07-12,West,Marketplace,Electronics,13,187.64,10.0,2195.35,28.3,3.5
+ORD-10423,2025-11-10,South,Online,Electronics,1,160.24,10.0,144.22,27.8,2.8
+ORD-10424,2025-04-26,West,Marketplace,Home & Kitchen,8,66.7,15.0,453.56,25.0,4.5
+ORD-10425,2025-05-25,West,Retail Store,Grocery,13,7.48,15.0,82.69,26.4,4.4
+ORD-10426,2025-03-01,West,Retail Store,Apparel,8,51.09,10.0,367.86,34.0,2.0
+ORD-10427,2025-08-22,West,Online,Grocery,8,19.38,0.0,155.06,43.0,4.0
+ORD-10428,2025-01-12,East,Marketplace,Electronics,6,109.1,5.0,621.85,31.2,4.2
+ORD-10429,2025-04-01,East,B2B Wholesale,Grocery,2,13.35,10.0,24.04,33.8,3.2
+ORD-10430,2025-09-18,West,Online,Grocery,8,11.37,0.0,90.96,29.4,1.9
+ORD-10431,2025-01-08,South,B2B Wholesale,Personal Care,12,18.21,0.0,218.49,39.0,2.6
+ORD-10432,2025-12-28,South,Online,Personal Care,2,24.32,0.0,48.64,29.0,1.6
+ORD-10433,2025-05-28,East,Online,Grocery,12,7.66,,87.35,38.3,4.1
+ORD-10434,2025-05-26,North,Online,Electronics,6,207.64,5.0,1183.56,45.6,0.9
+ORD-10435,2025-07-15,West,Marketplace,Electronics,7,213.92,0.0,1497.46,33.2,7.7
+ORD-10436,2025-08-22,North,Retail Store,Electronics,3,168.7,15.0,430.19,11.5,6.8
+ORD-10437,2025-06-17,South,Online,Home & Kitchen,9,28.11,25.0,189.72,16.7,4.3
+ORD-10438,2025-11-19,South,Retail Store,Personal Care,3,18.02,0.0,54.06,42.0,5.6
+ORD-10439,2025-12-18,North,Online,Home & Kitchen,4,96.81,25.0,290.43,23.8,5.4
+ORD-10440,2025-03-15,West,Retail Store,Grocery,10,5.0,0.0,50.0,35.6,3.6
+ORD-10441,2025-09-15,South,Marketplace,Electronics,1,164.36,25.0,123.27,26.8,2.9
+ORD-10442,2025-04-20,South,Retail Store,Personal Care,6,16.92,25.0,76.14,23.4,2.6
+ORD-10443,2025-12-30,North,Marketplace,Electronics,8,216.21,0.0,1729.65,41.9,7.9
+ORD-10444,2025-04-03,South,Retail Store,Apparel,2,39.9,15.0,67.83,31.7,1.8
+ORD-10445,2025-04-18,North,B2B Wholesale,Personal Care,4,26.42,35.0,68.7,24.6,1.9
+ORD-10446,2025-09-18,North,Online,Grocery,5,18.26,25.0,68.48,22.6,5.9
+ORD-10447,2025-10-16,North,Online,Home & Kitchen,9,107.97,35.0,631.63,20.6,5.6
+ORD-10448,2025-02-16,South,Online,Electronics,13,170.87,10.0,1999.15,26.5,2.7
+ORD-10449,2025-07-22,East,Retail Store,Home & Kitchen,11,80.96,0.0,890.53,30.1,4.6
+ORD-10450,2025-05-07,North,Retail Store,Electronics,3,113.17,15.0,288.59,36.8,
+ORD-10451,2025-08-12,North,Marketplace,Grocery,1,20.76,10.0,18.69,29.9,1.2
+ORD-10452,2025-07-23,North,Online,Personal Care,1,19.44,10.0,17.49,33.7,7.1
+ORD-10453,2025-12-26,West,Online,Electronics,8,154.77,5.0,1176.22,32.1,4.9
+ORD-10454,2025-12-07,West,Retail Store,Electronics,3,179.0,10.0,483.3,24.7,4.3
+ORD-10455,2025-08-27,West,B2B Wholesale,Electronics,4,109.67,0.0,438.68,34.1,5.0
+ORD-10456,2025-09-05,North,Online,Grocery,12,16.92,10.0,182.68,37.8,4.0
+ORD-10457,2025-11-25,West,Online,Apparel,12,59.61,0.0,715.32,37.6,3.1
+ORD-10458,2025-03-08,North,Online,Personal Care,11,25.76,10.0,255.0,17.4,0.6
+ORD-10459,2025-09-22,South,Retail Store,Home & Kitchen,4,44.61,15.0,151.66,24.4,3.6
+ORD-10460,2025-10-09,West,Online,Home & Kitchen,9,71.71,5.0,613.12,42.8,1.1
+ORD-10461,2025-02-16,North,Online,Electronics,8,213.39,5.0,1621.77,29.9,9.8
+ORD-10462,2025-11-18,East,Retail Store,Grocery,3,8.49,0.0,25.46,22.3,3.0
+ORD-10463,2025-09-13,North,Online,Apparel,8,35.1,35.0,182.53,27.1,9.7
+ORD-10464,2025-05-07,West,Online,Home & Kitchen,7,90.22,10.0,568.36,32.9,3.6
+ORD-10465,2025-06-26,North,Online,Personal Care,6,25.62,5.0,146.04,30.8,2.2
+ORD-10466,2025-06-28,North,B2B Wholesale,Personal Care,10,26.47,0.0,264.72,31.6,6.9
+ORD-10467,2025-12-02,North,Online,Grocery,9,23.44,0.0,210.94,41.0,4.2
+ORD-10468,2025-12-20,West,Online,Electronics,7,201.08,5.0,1337.21,27.7,11.9
+ORD-10469,2025-10-22,North,Online,Home & Kitchen,10,86.17,25.0,646.28,27.7,2.1
+ORD-10470,2025-08-27,North,Retail Store,Apparel,10,80.53,10.0,724.76,32.0,7.1
+ORD-10471,2025-02-08,West,Marketplace,Home & Kitchen,8,70.04,0.0,560.36,35.6,7.3
+ORD-10472,2025-11-30,North,Online,Electronics,4,144.1,15.0,489.92,26.7,5.2
+ORD-10473,2025-02-18,West,Online,Electronics,10,199.25,5.0,1892.88,30.1,7.4
+ORD-10474,2025-03-02,West,Online,Apparel,10,53.27,15.0,452.78,32.5,3.1
+ORD-10475,2025-01-26,South,Retail Store,Apparel,13,41.68,0.0,541.83,28.4,1.8
+ORD-10476,2025-12-12,West,B2B Wholesale,Apparel,2,35.61,10.0,64.1,18.0,2.3
+ORD-10477,2025-06-30,North,Retail Store,Home & Kitchen,6,116.73,25.0,525.29,24.2,3.5
+ORD-10478,2025-03-28,North,Online,Home & Kitchen,13,80.05,0.0,1040.61,38.1,5.4
+ORD-10479,2025-01-30,West,Marketplace,Apparel,7,39.21,10.0,247.04,31.6,1.9
+ORD-10480,2025-05-31,East,Marketplace,Apparel,13,58.99,35.0,498.48,17.4,2.6
+ORD-10481,2025-09-22,North,Online,Electronics,1,175.09,0.0,175.09,31.9,2.0
+ORD-10482,2025-12-30,West,Online,Home & Kitchen,1,69.32,0.0,69.32,39.1,5.9
+ORD-10483,2025-07-21,East,Online,Apparel,11,54.75,10.0,542.0,28.2,9.6
+ORD-10484,2025-08-10,South,Marketplace,Electronics,5,121.87,0.0,609.33,30.8,1.6
+ORD-10485,2025-11-02,South,Retail Store,Apparel,7,52.23,0.0,365.62,32.0,4.7
+ORD-10486,2025-11-26,West,Retail Store,Home & Kitchen,6,109.39,5.0,623.52,44.4,6.4
+ORD-10487,2025-04-13,West,Marketplace,Apparel,6,53.59,15.0,273.33,14.5,2.9
+ORD-10488,2025-12-29,South,Online,Home & Kitchen,13,67.04,0.0,871.52,37.2,1.2
+ORD-10489,2025-07-09,West,Online,Home & Kitchen,2,64.62,0.0,129.24,23.1,6.9
+ORD-10490,2025-12-06,West,Online,Personal Care,11,21.54,15.0,201.38,25.0,1.1
+ORD-10491,2025-02-12,South,Marketplace,Personal Care,12,22.48,5.0,256.23,28.4,8.1
+ORD-10492,2025-02-05,West,Retail Store,Personal Care,9,21.73,15.0,166.26,12.2,2.0
+ORD-10493,2025-11-19,West,Online,Apparel,6,59.0,5.0,336.28,33.8,1.0
+ORD-10494,2025-09-03,West,Online,Personal Care,3,13.6,25.0,30.6,17.8,2.4
+ORD-10495,2025-03-05,,Marketplace,Home & Kitchen,9,89.95,10.0,728.57,14.9,3.3
+ORD-10496,2025-11-23,North,Marketplace,Apparel,7,43.44,0.0,304.11,39.5,3.7
+ORD-10497,2025-02-07,East,Retail Store,Home & Kitchen,2,80.97,25.0,121.46,29.6,4.9
+ORD-10498,2025-09-07,West,Online,Apparel,5,34.48,5.0,163.76,40.9,4.0
+ORD-10499,2025-03-16,West,B2B Wholesale,Home & Kitchen,13,98.58,0.0,1281.54,36.3,9.2
+ORD-10500,2025-01-26,North,Marketplace,Personal Care,4,31.47,0.0,125.9,34.3,3.2
+ORD-10501,2025-10-22,North,Retail Store,Grocery,3,19.84,10.0,53.56,37.1,4.1
+ORD-10502,2025-11-06,North,Retail Store,Grocery,9,9.94,0.0,89.47,44.9,3.9
+ORD-10503,2025-02-08,East,B2B Wholesale,Home & Kitchen,3,89.34,0.0,268.02,41.4,0.9
+ORD-10504,2025-02-03,North,B2B Wholesale,Home & Kitchen,12,81.49,0.0,977.88,27.9,1.4
+ORD-10505,2025-08-13,North,Retail Store,Personal Care,12,14.37,5.0,163.8,32.6,3.5
+ORD-10506,2025-01-11,East,Online,Apparel,13,47.71,5.0,589.2,34.1,4.4
+ORD-10507,2025-09-30,West,Online,Grocery,12,17.46,5.0,199.02,19.5,0.6
+ORD-10508,2025-12-01,East,Marketplace,Home & Kitchen,4,84.29,0.0,337.15,37.1,9.4
+ORD-10509,2025-10-02,North,Retail Store,Electronics,3,187.98,0.0,563.93,48.8,4.6
+ORD-10510,2025-03-26,North,Online,Electronics,5,193.11,10.0,868.97,32.7,3.3
+ORD-10511,2025-03-11,,Online,Grocery,7,21.89,5.0,145.6,40.8,4.5
+ORD-10512,2025-09-06,North,B2B Wholesale,Electronics,12,235.17,10.0,2539.85,29.7,2.3
+ORD-10513,2025-01-23,North,Marketplace,Apparel,10,13.6,0.0,135.95,33.5,3.8
+ORD-10514,2025-07-16,West,B2B Wholesale,Apparel,9,44.19,0.0,397.72,36.5,4.2
+ORD-10515,2025-06-13,South,Retail Store,Electronics,12,172.59,0.0,2071.09,28.7,7.0
+ORD-10516,2025-09-29,North,Marketplace,Apparel,9,26.97,5.0,230.63,25.0,3.0
+ORD-10517,2025-03-15,West,Marketplace,Personal Care,5,24.57,5.0,116.68,39.5,1.1
+ORD-10518,2025-10-06,South,Online,Electronics,6,236.19,15.0,1204.59,34.7,1.8
+ORD-10519,2025-09-13,South,Online,Grocery,7,11.65,,77.5,24.8,2.8
+ORD-10520,2025-03-29,North,B2B Wholesale,Grocery,2,17.35,5.0,32.96,37.5,1.2
+ORD-10521,2025-05-11,,Online,Apparel,10,37.01,10.0,333.09,27.9,1.6
+ORD-10522,2025-01-25,North,Retail Store,Electronics,9,149.76,0.0,6065.46,36.2,1.8
+ORD-10523,2025-06-14,West,Retail Store,Home & Kitchen,10,101.33,5.0,962.65,34.2,2.7
+ORD-10524,2025-04-06,West,Retail Store,Electronics,7,155.58,0.0,1089.09,40.5,4.6
+ORD-10525,2025-02-11,North,Online,Apparel,11,53.55,5.0,559.56,31.8,2.6
+ORD-10526,2025-07-24,West,Marketplace,Grocery,13,8.52,0.0,110.7,43.2,4.8
+ORD-10527,2025-07-27,West,Online,Grocery,8,23.45,15.0,159.46,27.8,3.3
+ORD-10528,2025-02-01,South,Marketplace,Personal Care,6,27.62,25.0,124.27,24.3,1.7
+ORD-10529,2025-03-09,West,Online,Apparel,2,45.81,0.0,91.62,28.6,4.2
+ORD-10530,2025-01-31,East,Retail Store,Personal Care,11,27.45,10.0,271.79,42.5,3.8
+ORD-10531,2025-09-05,East,Marketplace,Personal Care,12,15.54,15.0,158.52,28.8,4.9
+ORD-10532,2025-05-04,North,Online,Apparel,10,62.19,0.0,621.9,38.6,5.5
+ORD-10533,2025-01-26,East,Online,Personal Care,12,22.06,15.0,224.97,15.3,7.1
+ORD-10534,2025-03-11,East,Marketplace,Electronics,12,170.82,10.0,1844.82,23.2,4.7
+ORD-10535,2025-12-23,West,Online,Electronics,11,157.88,25.0,1302.47,28.3,3.7
+ORD-10536,2025-04-04,South,Online,Home & Kitchen,7,63.26,35.0,287.82,16.6,4.9
+ORD-10537,2025-09-07,West,Retail Store,Electronics,2,211.26,0.0,422.52,21.6,2.4
+ORD-10538,2025-06-20,South,B2B Wholesale,Electronics,1,191.52,5.0,181.94,38.0,2.3
+ORD-10539,2025-03-08,North,Retail Store,Grocery,3,18.61,5.0,53.03,27.7,
+ORD-10540,2025-04-23,West,Online,Grocery,6,15.96,0.0,95.79,43.2,2.3
+ORD-10541,2025-01-06,West,B2B Wholesale,Home & Kitchen,10,83.49,0.0,834.94,33.4,1.8
+ORD-10542,2025-09-30,East,Retail Store,Grocery,6,14.32,35.0,55.87,16.1,4.7
+ORD-10543,2025-05-03,West,Retail Store,Grocery,1,24.92,0.0,24.92,41.7,2.5
+ORD-10544,2025-07-02,West,Online,Electronics,3,109.44,,311.91,25.4,5.5
+ORD-10545,2025-02-25,West,Online,Apparel,13,63.13,15.0,697.6,19.3,6.8
+ORD-10546,2025-10-28,,Online,Apparel,13,64.41,0.0,837.39,32.7,2.0
+ORD-10547,2025-03-21,South,Retail Store,Electronics,5,141.65,5.0,672.85,36.6,5.1
+ORD-10548,2025-07-26,South,Online,Personal Care,11,37.38,35.0,267.24,6.1,2.2
+ORD-10549,2025-11-15,North,Retail Store,Apparel,10,59.95,5.0,569.49,20.4,2.9
+ORD-10550,2025-09-18,West,Online,Home & Kitchen,13,91.97,0.0,1195.56,39.4,4.1
+ORD-10551,2025-08-09,West,Online,Electronics,12,181.26,0.0,2175.13,30.1,2.3
+ORD-10552,2025-11-21,North,Online,Electronics,9,170.22,25.0,1149.02,17.7,3.9
+ORD-10553,2025-03-06,South,Retail Store,Grocery,6,15.16,0.0,90.97,21.9,3.0
+ORD-10554,2025-12-18,South,Marketplace,Electronics,9,197.57,5.0,1689.26,26.8,5.5
+ORD-10555,2025-07-23,North,Online,Apparel,5,64.81,0.0,324.07,34.0,5.6
+ORD-10556,2025-05-30,North,Online,Apparel,5,50.18,5.0,238.33,37.3,2.3
+ORD-10557,2025-04-04,North,Online,Home & Kitchen,8,57.14,25.0,342.83,15.2,4.1
+ORD-10558,2025-09-29,North,Marketplace,Home & Kitchen,8,89.25,,678.31,42.0,6.1
+ORD-10559,2025-12-23,North,Online,Home & Kitchen,8,91.04,35.0,473.41,10.3,1.6
+ORD-10560,2025-09-09,South,Marketplace,Electronics,6,209.46,0.0,1256.76,29.6,
+ORD-10561,2025-01-12,North,Online,Apparel,6,56.95,5.0,324.59,41.2,4.0
+ORD-10562,2025-06-21,East,Online,Grocery,1,14.92,15.0,12.68,27.1,1.6
+ORD-10563,2025-09-25,North,Marketplace,Home & Kitchen,8,56.81,5.0,431.78,27.7,2.5
+ORD-10564,2025-05-26,West,Retail Store,Personal Care,8,18.79,0.0,150.33,33.0,8.6
+ORD-10565,2025-10-10,West,Online,Personal Care,13,14.19,15.0,156.77,34.5,2.3
+ORD-10566,2025-09-16,North,B2B Wholesale,Personal Care,7,25.42,5.0,169.05,40.8,2.4
+ORD-10567,2025-01-25,North,Online,Electronics,7,176.24,5.0,1172.03,25.9,4.7
+ORD-10568,2025-07-23,North,Online,Apparel,1,42.72,35.0,27.77,14.5,1.4
+ORD-10569,2025-03-04,South,Online,Home & Kitchen,3,19.32,0.0,57.96,34.6,3.1
+ORD-10570,2025-06-27,West,Retail Store,Apparel,5,33.03,0.0,165.16,27.6,1.8
+ORD-10571,2025-05-21,South,Marketplace,Grocery,5,20.48,0.0,102.42,33.6,3.9
+ORD-10572,2025-10-22,South,Online,Home & Kitchen,5,61.7,5.0,293.1,31.3,0.5
+ORD-10573,2025-11-13,North,B2B Wholesale,Personal Care,6,26.16,0.0,156.98,41.4,3.5
+ORD-10574,2025-06-18,North,Retail Store,Grocery,10,10.44,10.0,93.94,36.3,4.1
+ORD-10575,2025-07-16,West,B2B Wholesale,Home & Kitchen,2,100.62,0.0,201.23,31.9,2.6
+ORD-10576,2025-08-17,,Marketplace,Grocery,5,15.42,10.0,69.41,27.1,2.7
+ORD-10577,2025-08-28,South,B2B Wholesale,Home & Kitchen,3,79.37,0.0,238.1,38.3,2.4
+ORD-10578,2025-08-20,East,Retail Store,Grocery,5,25.3,5.0,120.19,27.4,3.0
+ORD-10579,2025-10-13,North,Online,Apparel,9,66.2,0.0,595.78,37.8,7.7
+ORD-10580,2025-12-25,West,Retail Store,Home & Kitchen,1,68.33,10.0,61.5,27.9,5.7
+ORD-10581,2025-10-30,South,Retail Store,Home & Kitchen,5,63.03,5.0,299.37,24.9,3.0
+ORD-10582,2025-02-19,South,Retail Store,Electronics,1,165.35,5.0,157.08,25.0,2.5
+ORD-10583,2025-06-23,West,Marketplace,Apparel,13,54.12,15.0,598.01,35.2,5.3
+ORD-10584,2025-06-18,South,Online,Grocery,10,15.58,10.0,140.21,27.5,3.7
+ORD-10585,2025-07-05,West,Marketplace,Home & Kitchen,4,66.69,0.0,266.75,44.7,1.5
+ORD-10586,2025-07-12,West,Online,Electronics,3,246.02,25.0,553.55,16.9,2.8
+ORD-10587,2025-09-20,West,B2B Wholesale,Apparel,2,46.63,0.0,93.26,35.9,7.2
+ORD-10588,2025-06-03,West,Online,Electronics,7,283.48,0.0,1984.37,49.6,4.6
+ORD-10589,2025-04-07,East,Online,Electronics,10,184.08,5.0,1748.79,24.4,2.5
+ORD-10590,2025-06-17,North,Marketplace,Grocery,8,23.14,0.0,185.13,21.7,1.1
+ORD-10591,2025-11-08,West,Marketplace,Apparel,12,52.29,0.0,627.45,42.4,3.8
+ORD-10592,2025-04-24,North,Marketplace,Apparel,5,59.56,10.0,268.0,23.1,
+ORD-10593,2025-01-08,North,B2B Wholesale,Home & Kitchen,4,60.59,0.0,242.38,33.9,3.0
+ORD-10594,2025-12-23,West,Online,Electronics,7,141.58,,842.41,21.9,5.4
+ORD-10595,2025-03-13,West,Marketplace,Apparel,3,53.52,25.0,120.41,22.0,4.6
+ORD-10596,2025-08-09,South,Online,Personal Care,13,29.93,10.0,350.2,22.3,1.1
+ORD-10597,2025-10-20,West,Retail Store,Home & Kitchen,3,74.74,10.0,201.81,27.3,3.4
+ORD-10598,2025-04-11,South,Retail Store,Grocery,7,10.85,10.0,68.38,31.4,1.3
+ORD-10599,2025-05-05,West,Online,Home & Kitchen,7,48.84,35.0,222.2,8.2,2.4
+ORD-10110,2025-01-25,North,Online,Apparel,7,31.0,35.0,141.04,7.7,5.5
+ORD-10419,2025-07-11,West,B2B Wholesale,Grocery,13,15.91,10.0,186.11,40.3,2.7
+ORD-10565,2025-10-10,West,Online,Personal Care,13,14.19,15.0,156.77,34.5,2.3
+ORD-10077,2025-12-30,South,Retail Store,Personal Care,11,21.87,25.0,180.39,22.3,2.2
+ORD-10181,2025-10-03,South,Online,Grocery,4,17.75,5.0,67.45,22.2,3.2
+ORD-10284,2025-06-09,West,Retail Store,Home & Kitchen,6,79.04,0.0,474.26,27.7,1.0
+ORD-10010,2025-03-15,East,Marketplace,Apparel,9,46.76,,420.83,24.9,2.7
+ORD-10469,2025-10-22,North,Online,Home & Kitchen,10,86.17,25.0,646.28,27.7,2.1

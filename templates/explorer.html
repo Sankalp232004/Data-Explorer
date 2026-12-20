@@ -3,86 +3,249 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Insight Lab · {{ filename }}</title>
+    <title>{{ dataset_label }} · Data Explorer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
     <script defer src="{{ url_for('static', filename='js/explorer.js') }}"></script>
 </head>
-<body class="explorer-body">
-    <header class="explorer-header">
-        <a class="logo" href="{{ url_for('home') }}">← Back to Studio</a>
-        <div>
-            <p class="eyebrow">Structured Insight Lab</p>
-            <h1>{{ filename }}</h1>
+<body class="studio-body">
+    <header class="site-header">
+        <div class="container nav-row">
+            <a class="brand" href="{{ url_for('home') }}">← Data Explorer</a>
+            <div class="header-meta">
+                <span class="header-title">{{ dataset_label }}</span>
+            </div>
+            <div class="header-actions">
+                <a class="btn small secondary" href="{{ url_for('api_profile', source_kind=source_kind, identifier=identifier) }}">JSON</a>
+                <a class="btn small primary" href="{{ url_for('export_markdown', source_kind=source_kind, identifier=identifier) }}">Export Report (.md)</a>
+            </div>
         </div>
     </header>
 
-    <main class="explorer-layout">
-        <section class="explorer-controls">
-            <div class="section-heading">
-                <p class="eyebrow">Chart Builder</p>
-                <h2>Mix and match fields</h2>
-            </div>
-            <form method="post" class="control-form">
-                <label for="x_axis">X-Axis</label>
-                <select name="x_axis" id="x_axis" class="control-select">
-                    {% for col in columns %}
-                    <option value="{{ col }}">{{ col }}</option>
-                    {% endfor %}
-                </select>
+    <main class="container studio-main">
+        <section class="kpi-strip" aria-label="Dataset summary">
+            <article class="kpi-card highlight">
+                <span class="kpi-label">Quality Score</span>
+                <span class="kpi-value">{{ "%.1f"|format(profile.quality.score) }}<small>/100</small></span>
+                <span class="badge grade-{{ profile.quality.grade|lower }}">Grade {{ profile.quality.grade }}</span>
+            </article>
+            <article class="kpi-card">
+                <span class="kpi-label">Rows</span>
+                <span class="kpi-value">{{ "{:,}".format(profile.row_count) }}</span>
+                <span class="kpi-sub">{{ profile.memory_kb }} KB in memory</span>
+            </article>
+            <article class="kpi-card">
+                <span class="kpi-label">Columns</span>
+                <span class="kpi-value">{{ profile.column_count }}</span>
+                <span class="kpi-sub">{{ profile.numeric_columns|length }} numeric · {{ profile.categorical_columns|length }} categorical</span>
+            </article>
+            <article class="kpi-card">
+                <span class="kpi-label">Missing Cells</span>
+                <span class="kpi-value">{{ "%.1f"|format(profile.missing_cell_pct) }}%</span>
+                <span class="kpi-sub">{{ "{:,}".format(profile.total_missing_cells) }} null values</span>
+            </article>
+            <article class="kpi-card">
+                <span class="kpi-label">Duplicates</span>
+                <span class="kpi-value">{{ "%.2f"|format(profile.duplicate_row_pct) }}%</span>
+                <span class="kpi-sub">{{ "{:,}".format(profile.duplicate_row_count) }} exact rows</span>
+            </article>
+        </section>
 
-                <label for="y_axis">Y-Axis</label>
-                <select name="y_axis" id="y_axis" class="control-select">
-                    {% for col in columns %}
-                    <option value="{{ col }}">{{ col }}</option>
-                    {% endfor %}
-                </select>
+        <div class="tab-bar" role="tablist" aria-label="Workspace views">
+            <button type="button" class="tab-btn{% if active_tab == 'overview' %} active{% endif %}" data-tab="overview" role="tab">Overview</button>
+            <button type="button" class="tab-btn{% if active_tab == 'profile' %} active{% endif %}" data-tab="profile" role="tab">Column Profile</button>
+            <button type="button" class="tab-btn{% if active_tab == 'visualize' %} active{% endif %}" data-tab="visualize" role="tab">Visualize</button>
+            <button type="button" class="tab-btn{% if active_tab == 'correlations' %} active{% endif %}" data-tab="correlations" role="tab">Correlations</button>
+            <button type="button" class="tab-btn{% if active_tab == 'data' %} active{% endif %}" data-tab="data" role="tab">Data Preview</button>
+        </div>
 
-                <label for="chart_type">Chart Type</label>
-                <select name="chart_type" id="chart_type" class="control-select">
-                    <option value="line">Line</option>
-                    <option value="scatter">Scatter</option>
-                    <option value="bar">Bar</option>
-                </select>
-
-                <button type="submit" class="btn primary">Generate Plot</button>
-            </form>
-
-            <div class="insight-stack">
-                {% for insight in insights %}
-                <article>
-                    <span class="metric-value">{{ insight.value }}</span>
-                    <span class="metric-label">{{ insight.label }}</span>
-                    <p>{{ insight.hint }}</p>
+        <section class="tab-panel{% if active_tab == 'overview' %} active{% endif %}" data-panel="overview">
+            <div class="panel-grid">
+                <article class="panel-card">
+                    <h2>Data Quality Breakdown</h2>
+                    <div class="meter-list">
+                        {% for label, score, weight in [
+                            ('Completeness', profile.quality.completeness, '45%'),
+                            ('Uniqueness', profile.quality.uniqueness, '25%'),
+                            ('Consistency', profile.quality.consistency, '15%'),
+                            ('Outlier Health', profile.quality.outlier_health, '15%')
+                        ] %}
+                        <div class="meter-row">
+                            <div class="meter-meta">
+                                <span>{{ label }} <small class="muted">({{ weight }})</small></span>
+                                <strong>{{ "%.1f"|format(score) }}</strong>
+                            </div>
+                            <div class="meter-track">
+                                <div class="meter-fill" style="width: {{ score }}%"></div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
                 </article>
-                {% endfor %}
+
+                <article class="panel-card">
+                    <h2>Automated Diagnostics</h2>
+                    <ul class="insight-list">
+                        {% for insight in profile.insights %}
+                        <li>{{ insight }}</li>
+                        {% endfor %}
+                    </ul>
+                </article>
             </div>
         </section>
 
-        <section class="explorer-results">
-            <div class="plot-area elevated">
-                <div class="section-heading">
-                    <p class="eyebrow">Visualization</p>
-                    <h2>Data story preview</h2>
+        <section class="tab-panel{% if active_tab == 'profile' %} active{% endif %}" data-panel="profile">
+            <article class="panel-card">
+                <h2>Column-Level Statistics</h2>
+                <div class="table-scroll">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Column</th>
+                                <th>Semantic Type</th>
+                                <th>Null %</th>
+                                <th>Unique</th>
+                                <th>Mean / Min</th>
+                                <th>Median / Max</th>
+                                <th>Std Dev</th>
+                                <th>Skew</th>
+                                <th>Outliers %</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for col in profile.columns %}
+                            <tr>
+                                <td><strong>{{ col.name }}</strong><br><small class="muted">{{ col.dtype }}</small></td>
+                                <td><span class="badge type-{{ col.inferred_type }}">{{ col.inferred_type }}</span></td>
+                                <td>{{ "%.1f"|format(col.null_pct) }}%</td>
+                                <td>{{ "{:,}".format(col.unique_count) }}<br><small class="muted">{{ "%.1f"|format(col.cardinality_pct) }}%</small></td>
+                                <td>{% if col.mean is not none %}{{ "%.2f"|format(col.mean) }}{% elif col.min_value is not none %}{{ col.min_value }}{% else %}—{% endif %}</td>
+                                <td>{% if col.median is not none %}{{ "%.2f"|format(col.median) }}{% elif col.max_value is not none %}{{ col.max_value }}{% else %}—{% endif %}</td>
+                                <td>{% if col.std is not none %}{{ "%.2f"|format(col.std) }}{% else %}—{% endif %}</td>
+                                <td>{% if col.skewness is not none %}{{ "%.2f"|format(col.skewness) }}{% else %}—{% endif %}</td>
+                                <td>{% if col.inferred_type == 'numeric' %}{{ "%.1f"|format(col.outlier_pct) }}%{% else %}—{% endif %}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
                 </div>
-                {% if plot_div %}
-                    {{ plot_div | safe }}
-                {% else %}
-                    <p>Select axes and chart style, then generate an insight-ready visualization.</p>
-                {% endif %}
-            </div>
+            </article>
+        </section>
 
-            <div class="data-table-area elevated">
-                <div class="section-heading">
-                    <p class="eyebrow">Sample Rows</p>
-                    <h2>First 10 records</h2>
-                </div>
+        <section class="tab-panel{% if active_tab == 'visualize' %} active{% endif %}" data-panel="visualize">
+            <div class="viz-layout">
+                <aside class="panel-card">
+                    <h2>Chart Builder</h2>
+                    <form method="post" class="control-form" id="chart-form">
+                        <label for="chart_type">Chart Type</label>
+                        <select name="chart_type" id="chart_type" class="control-select">
+                            {% for ctype in chart_types %}
+                            <option value="{{ ctype }}"{% if selected_chart.chart_type == ctype %} selected{% endif %}>{{ ctype|title }}</option>
+                            {% endfor %}
+                        </select>
+
+                        <label for="x_axis">X-Axis</label>
+                        <select name="x_axis" id="x_axis" class="control-select">
+                            {% for col in columns %}
+                            <option value="{{ col }}"{% if selected_chart.x_axis == col %} selected{% endif %}>{{ col }}</option>
+                            {% endfor %}
+                        </select>
+
+                        <div id="y-group">
+                            <label for="y_axis">Y-Axis</label>
+                            <select name="y_axis" id="y_axis" class="control-select">
+                                <option value="">— None —</option>
+                                {% for col in columns %}
+                                <option value="{{ col }}"{% if selected_chart.y_axis == col %} selected{% endif %}>{{ col }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <div id="agg-group">
+                            <label for="aggregation">Aggregation (Bar)</label>
+                            <select name="aggregation" id="aggregation" class="control-select">
+                                {% for agg in aggregations %}
+                                <option value="{{ agg }}"{% if selected_chart.aggregation == agg %} selected{% endif %}>{{ agg|title }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <div id="color-group">
+                            <label for="color_by">Color / Segment By</label>
+                            <select name="color_by" id="color_by" class="control-select">
+                                <option value="">— None —</option>
+                                {% for col in columns %}
+                                <option value="{{ col }}"{% if selected_chart.color_by == col %} selected{% endif %}>{{ col }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn primary full-width">Update Visualization</button>
+                    </form>
+                </aside>
+
+                <article class="panel-card plot-surface">
+                    {% if chart_error %}
+                    <div class="alert" role="alert">{{ chart_error }}</div>
+                    {% elif plot_html %}
+                    {{ plot_html | safe }}
+                    {% else %}
+                    <p class="muted">Configure chart options on the left to render a visualization.</p>
+                    {% endif %}
+                </article>
+            </div>
+        </section>
+
+        <section class="tab-panel{% if active_tab == 'correlations' %} active{% endif %}" data-panel="correlations">
+            <div class="panel-grid">
+                <article class="panel-card plot-surface">
+                    <h2>Pearson Correlation Matrix</h2>
+                    {% if heatmap_html %}
+                    {{ heatmap_html | safe }}
+                    {% else %}
+                    <p class="muted">At least two non-constant numeric columns are required to compute correlations.</p>
+                    {% endif %}
+                </article>
+
+                <article class="panel-card">
+                    <h2>Strongest Feature Pairs</h2>
+                    {% if profile.top_correlations %}
+                    <table class="data-table compact">
+                        <thead>
+                            <tr>
+                                <th>Feature A</th>
+                                <th>Feature B</th>
+                                <th>r</th>
+                                <th>Strength</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for pair in profile.top_correlations %}
+                            <tr>
+                                <td><code>{{ pair.left }}</code></td>
+                                <td><code>{{ pair.right }}</code></td>
+                                <td>{{ "%+.3f"|format(pair.coefficient) }}</td>
+                                <td>{{ pair.strength }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                    {% else %}
+                    <p class="muted">No numeric pairs available.</p>
+                    {% endif %}
+                </article>
+            </div>
+        </section>
+
+        <section class="tab-panel{% if active_tab == 'data' %} active{% endif %}" data-panel="data">
+            <article class="panel-card">
+                <h2>Sample Records (First {{ preview_row_count }} Rows)</h2>
                 <div class="table-scroll">
                     {{ table_html | safe }}
                 </div>
-            </div>
+            </article>
         </section>
     </main>
 </body>
